@@ -237,6 +237,8 @@ a.fnref:hover { color: var(--gold-pale) !important; }
 .prose a.fnback:hover { color: var(--gold-pale); }
 .prose .sources ul { list-style: none; padding-left: 0; font-size: 17.5px; color: var(--ink-muted); }
 .prose .sources li { padding-left: 1.4em; text-indent: -1.4em; }
+.prose .sources p { padding-left: 1.8em; text-indent: -1.8em; }
+.prose .sources p:has(> strong:only-child) { padding-left: 0; text-indent: 0; }
 .prose .sources p strong:only-child { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
 .prose :target, .prose li:target { background: rgba(232,153,104,.10); transition: background 1.2s; }
 .paper-end { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }

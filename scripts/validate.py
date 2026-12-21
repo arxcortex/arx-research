@@ -11,7 +11,7 @@ PRIVACY = [
     (r'(?i)heiens', 'private reader-model name'),
     (r'\bJacob\b', 'personal first name'),
     (r'/workspace', 'private box path'),
-    (r'(?i)c:\\\\users', 'private PC path'),
+    (r'(?i)c:[\\/]+users', 'private PC path'),
     (r'(?i)onedrive', 'private PC path'),
     (r'(?i)grok[ -]?bot', 'tool footer/mention'),
     (r'(?i)\b(researchbot|memebot|chronobot|auditbot|privacybot|bridgebot)\b', 'internal bot name'),
@@ -94,10 +94,21 @@ if manifest is not None:
         refs = set(re.findall(r'\[\^(\w+)\](?!:)', md))
         if refs - defs:
             errors.append(f'{f}: footnote refs without definitions: {sorted(refs - defs)}')
+        if defs - refs:
+            errors.append(f'{f}: footnote definitions never referenced in the text: {sorted(defs - refs)}')
         if len(defs) != e.get('footnotes_count'):
             errors.append(f'{f}: footnotes_count {e.get("footnotes_count")} != {len(defs)} definitions')
-        if not re.search(r'^## (Sources|Bibliography)\s*$', md, re.M):
+        bib = re.search(r'^## (Sources|Bibliography)\s*$', md, re.M)
+        if not bib:
             errors.append(f'{f}: missing Sources/Bibliography section')
+        else:
+            sec = re.split(r'^## ', md[bib.end():], flags=re.M)[0]
+            n_src = sum(1 for l in sec.split('\n')
+                        if l.strip() and not re.fullmatch(r'(\*[^*]+\*|\*\*[^*]+\*\*)', l.strip()))
+            if n_src == 0:
+                errors.append(f'{f}: Sources/Bibliography section is empty')
+            elif n_src != e.get('sources_count'):
+                errors.append(f'{f}: sources_count {e.get("sources_count")} != {n_src} bibliography entries')
 
 pdir = os.path.join(ROOT, 'papers')
 for name in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
