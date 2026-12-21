@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arx Research | Arx Cortex</title>
+<meta name="description" content="Arx Research: long-form, sourced essays from Arx Cortex on the lineages of ideas, the eras of the Chronosphere, and standalone historical papers.">
+<meta name="author" content="Arx Cortex">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://arxcortex.io/research.html">
+
+<meta property="og:title" content="Arx Research | Arx Cortex">
+<meta property="og:description" content="Long-form, sourced essays on the lineages of ideas, the eras of the Chronosphere, and standalone historical papers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arxcortex.io/research.html">
+<meta property="og:site_name" content="Arx Cortex">
+<meta property="og:image" content="https://arxcortex.io/assets/og/research.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arx Research, long-form essays from Arx Cortex">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arx Research | Arx Cortex">
+<meta name="twitter:description" content="Long-form, sourced essays on the lineages of ideas, the eras of the Chronosphere, and standalone historical papers.">
+<meta name="twitter:image" content="https://arxcortex.io/assets/og/research.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Arx Research",
+  "url": "https://arxcortex.io/research.html",
+  "description": "Long-form, sourced essays from Arx Cortex.",
+  "publisher": {"@type": "Organization", "name": "Arx Cortex"},
+  "inLanguage": "en",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cinzel:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black-deepest: #050608;
+  --black-base: #0a0a0d;
+  --black-warm: #0d0e12;
+  --black-stone: #15161b;
+  --gold-pale: #f4c89a;
+  --gold-bright: #e89968;
+  --gold: #b87333;
+  --gold-warm: #9c5a25;
+  --gold-deep: #7a4218;
+  --cyan: #28c7ff;
+  --bone: #ede4c8;
+  --bone-dim: #b8ad8e;
+  --bg: var(--black-deepest);
+  --bg-elev: #0d0e12;
+  --bg-card: #111114;
+  --ink: var(--bone);
+  --ink-muted: var(--bone-dim);
+  --ink-faint: #6a5d44;
+  --rule: rgba(184, 115, 51, .28);
+  --rule-strong: rgba(232, 153, 104, .45);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(40,199,255,0.045), transparent 34%),
+    radial-gradient(ellipse at 50% 45%, rgba(184,115,51,0.04), transparent 56%),
+    linear-gradient(180deg, var(--black-deepest), var(--black-base) 50%, var(--black-deepest));
+  color: var(--ink);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a { color: var(--gold-bright); }
+:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+
+/* TOP BAR */
+.topbar {
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 32px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.topbar a { color: var(--ink-muted); text-decoration: none; border-bottom: 1px solid transparent; transition: all 0.2s; }
+.topbar a:hover { color: var(--gold); border-bottom-color: var(--gold-deep); }
+.topbar .crest { color: var(--gold); }
+
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 48px 32px 80px; flex: 1; }
+
+/* MASTHEAD */
+.masthead { text-align: center; margin-bottom: 40px; padding-bottom: 32px; border-bottom: 1px solid var(--rule); }
+.masthead .sigil { width: 64px; height: 64px; object-fit: contain; margin: 0 auto 14px; display: block; }
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+h1.site-title {
+  font-family: 'Cinzel', 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1.08;
+  letter-spacing: 0.04em;
+  color: var(--bone);
+  margin-bottom: 14px;
+}
+.subtitle { font-style: italic; font-size: 21px; color: var(--ink-muted); max-width: 640px; margin: 0 auto 14px; line-height: 1.5; }
+.masthead .divider { display: block; width: min(420px, 80%); height: auto; margin: 10px auto 16px; opacity: .9; }
+.meta-line { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; color: var(--ink-faint); text-transform: uppercase; }
+.home-link {
+  display: inline-block; margin-top: 18px;
+  font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--gold); text-decoration: none; border-bottom: 1px solid transparent; transition: all .2s;
+}
+.home-link:hover { color: var(--gold-bright); border-bottom-color: var(--rule-strong); }
+
+/* CONTROLS */
+.controls { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.tracks { display: flex; flex-wrap: wrap; gap: 8px; }
+.track-btn {
+  font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink-muted); background: var(--bg-elev); border: 1px solid var(--rule); padding: 8px 14px; cursor: pointer; transition: all .2s;
+}
+.track-btn:hover { color: var(--gold-bright); border-color: var(--rule-strong); }
+.track-btn[aria-pressed="true"] { color: var(--black-deepest); background: var(--gold); border-color: var(--gold-bright); }
+.track-btn .n { opacity: .75; margin-left: 6px; }
+.search { flex: 1 1 260px; max-width: 380px; position: relative; }
+.search input {
+  width: 100%; background: var(--bg-elev); border: 1px solid var(--rule); color: var(--bone);
+  font-family: 'Cormorant Garamond', Georgia, serif; font-size: 18px; padding: 8px 14px;
+}
+.search input::placeholder { color: var(--ink-faint); font-style: italic; }
+.search input:focus { outline: none; border-color: var(--rule-strong); }
+.result-line { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 18px; }
+
+/* LIBRARY */
+.group { margin-bottom: 44px; }
+.group-title {
+  font-family: 'Cinzel', serif; font-weight: 500; font-size: 22px; letter-spacing: 0.08em; color: var(--gold-pale);
+  display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px;
+}
+.group-title::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+.group-title .n { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--ink-faint); letter-spacing: .15em; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.card {
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--bg-card); border: 1px solid var(--rule); padding: 22px 24px 20px;
+  text-decoration: none; color: inherit; transition: border-color .2s, transform .2s, background .2s;
+}
+.card:hover { border-color: var(--rule-strong); background: var(--bg-elev); transform: translateY(-2px); }
+.card-meta { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.card-meta .era { color: var(--ink-muted); }
+.card h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 26px; line-height: 1.2; color: var(--bone); }
+.card .dek { font-style: italic; color: var(--ink-muted); font-size: 18px; line-height: 1.5; }
+.card-foot { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+.badge {
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.08em;
+  color: var(--gold-bright); border: 1px solid var(--rule); padding: 2px 8px; text-decoration: none; background: rgba(184,115,51,.06);
+}
+.badge:hover { border-color: var(--gold-bright); color: var(--gold-pale); }
+.badge.chrono { color: var(--cyan); border-color: rgba(40,199,255,.28); background: rgba(40,199,255,.04); }
+.badge.chrono:hover { border-color: var(--cyan); }
+
+.state { text-align: center; padding: 48px 20px; color: var(--ink-muted); font-style: italic; border: 1px dashed var(--rule); background: var(--bg-elev); }
+.state.error { color: var(--gold-pale); }
+.state button, .btn {
+  font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold-bright); background: transparent; border: 1px solid var(--rule); padding: 8px 14px; cursor: pointer; text-decoration: none; transition: all .2s;
+}
+.state button { margin-top: 16px; }
+.state button:hover, .btn:hover { border-color: var(--gold-bright); color: var(--gold-pale); }
+
+/* READER */
+#reader-view { padding-top: 8px; }
+.reader { max-width: 780px; margin: 0 auto; }
+.reader-bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.reader-bar .right { display: flex; gap: 10px; flex-wrap: wrap; }
+.paper-head { text-align: center; margin-bottom: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
+.paper-head .card-meta { justify-content: center; margin-bottom: 14px; }
+.paper-head h2 { font-family: 'Cinzel', serif; font-weight: 500; font-size: clamp(28px, 4.4vw, 42px); line-height: 1.18; letter-spacing: 0.02em; color: var(--bone); margin-bottom: 14px; }
+.paper-head .dek { font-style: italic; font-size: 21px; color: var(--ink-muted); line-height: 1.5; max-width: 640px; margin: 0 auto 16px; }
+.paper-head .links { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.paper-head .byline { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); margin-top: 16px; }
+
+.prose { font-size: 19px; line-height: 1.68; }
+.prose > * + * { margin-top: 1em; }
+.prose h1 { display: none; }
+.prose h2 { font-family: 'Cinzel', serif; font-weight: 500; font-size: 26px; letter-spacing: 0.03em; color: var(--gold-pale); margin-top: 2em; line-height: 1.3; }
+.prose h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 23px; color: var(--gold-bright); margin-top: 1.6em; }
+.prose p { hyphens: auto; }
+.prose a, .prose li, .prose code { overflow-wrap: anywhere; }
+.prose a { color: var(--gold-bright); text-decoration: none; border-bottom: 1px solid rgba(232,153,104,.35); transition: all .15s; }
+.prose a:hover { color: var(--gold-pale); border-bottom-color: var(--gold-pale); }
+.prose strong { color: var(--gold-pale); font-weight: 600; }
+.prose em { font-style: italic; }
+.prose code { font-family: 'JetBrains Mono', monospace; font-size: .82em; color: var(--gold-pale); background: var(--bg-elev); padding: 1px 5px; border: 1px solid var(--rule); }
+.prose ul, .prose ol { padding-left: 1.5em; }
+.prose li + li { margin-top: .4em; }
+.prose li::marker { color: var(--gold); }
+.prose hr { border: 0; height: 1px; background: var(--rule); margin: 2.2em auto; width: 60%; }
+.prose blockquote { border-left: 2px solid var(--gold-deep); padding: 4px 0 4px 20px; color: var(--ink-muted); font-style: italic; }
+.prose .entry-line { text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-faint); }
+.prose p.cta { text-align: center; margin: 1.6em 0; }
+.prose p.cta a { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; border: 1px solid var(--rule); padding: 8px 16px; display: inline-block; }
+.prose p.cta a:hover { border-color: var(--gold-bright); }
+
+a.fnref { border-bottom: 0 !important; font-size: .72em; line-height: 0; vertical-align: super; padding: 0 1px; color: var(--gold) !important; font-family: 'JetBrains Mono', monospace; }
+a.fnref:hover { color: var(--gold-pale) !important; }
+.prose .notes, .prose .sources { margin-top: 2.6em; padding-top: 1.4em; border-top: 1px solid var(--rule); }
+.prose .notes h2, .prose .sources h2 { margin-top: 0; font-size: 22px; }
+.prose ol.footnotes { list-style: none; padding-left: 0; counter-reset: fn; font-size: 17px; line-height: 1.6; color: var(--ink-muted); }
+.prose ol.footnotes li { display: grid; grid-template-columns: 2.4em 1fr; gap: 4px; scroll-margin-top: 24px; }
+.prose ol.footnotes li .fnnum { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold); padding-top: 4px; }
+.prose a.fnback { border-bottom: 0; margin-left: 6px; color: var(--gold); text-decoration: none; }
+.prose a.fnback:hover { color: var(--gold-pale); }
+.prose .sources ul { list-style: none; padding-left: 0; font-size: 17.5px; color: var(--ink-muted); }
+.prose .sources li { padding-left: 1.4em; text-indent: -1.4em; }
+.prose .sources p strong:only-child { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.prose :target, .prose li:target { background: rgba(232,153,104,.10); transition: background 1.2s; }
+.paper-end { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }
+.paper-end .lic { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); }
+.paper-end .lic a { color: var(--gold-deep); text-decoration: none; }
+
+/* FOOTER */
+footer.site-footer { border-top: 1px solid var(--rule); padding: 26px 32px 30px; text-align: center; }
+.footer-copyright { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: var(--ink-muted); }
+.footer-copyright a { color: var(--gold-deep); text-decoration: none; }
+.footer-copyright a:hover { color: var(--gold); }
+.footer-motto { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--ink-faint); margin-top: 6px; font-size: 16px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+@media (max-width: 760px) {
+  .cards { grid-template-columns: 1fr; }
+  .wrap { padding: 32px 18px 60px; }
+  .topbar { padding: 12px 18px; }
+  .search { max-width: none; flex-basis: 100%; }
+  .card { padding: 18px 18px 16px; }
+  .card h3 { font-size: 24px; }
+  .prose { font-size: 18px; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span><a href="/">◆ ΛRX CORTEX</a> &nbsp;·&nbsp; <span class="crest">RESEARCH</span></span>
+  <span>MMXXVI</span>
+</div>
+
+<main class="wrap">
+  <header class="masthead" id="masthead">
+    <img class="sigil" src="assets/brand/sigil-copper.webp" alt="" aria-hidden="true">
+    <div class="eyebrow">ΛRX CORTEX · Library</div>
+    <h1 class="site-title">Arx Research</h1>
+    <p class="subtitle">Long-form, sourced essays on the lineages of ideas, the eras of the Chronosphere, and the turns of history.</p>
+    <img class="divider" src="assets/generated/arx_divider.webp" alt="" aria-hidden="true">
+    <div class="meta-line" id="lib-meta">Library · Anno Domini MMXXVI</div>
+    <br>
+    <a class="home-link" href="/">← Return to Arx Cortex</a>
+  </header>
+
+  <!-- LIBRARY INDEX -->
+  <section id="index-view" aria-label="Research library">
+    <div class="controls">
+      <div class="tracks" id="tracks" role="group" aria-label="Filter by track"></div>
+      <div class="search">
+        <label for="q" class="sr-only">Search papers</label>
+        <input id="q" type="search" placeholder="Search titles, eras, topics…" autocomplete="off">
+      </div>
+    </div>
+    <div class="result-line" id="result-line" aria-live="polite"></div>
+    <div id="library"><div class="state" id="lib-loading">Loading the library…</div></div>
+  </section>
+
+  <!-- READER -->
+  <section id="reader-view" class="reader" aria-label="Paper reader" hidden>
+    <div class="reader-bar">
+      <a class="btn" href="#" id="back-index">← Back to library</a>
+      <div class="right">
+        <button class="btn" type="button" id="copy-link">Copy link</button>
+      </div>
+    </div>
+    <div id="reader-body"><div class="state">Loading paper…</div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-copyright">© 2026 Arx Cortex. Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, code <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT</a>.</div>
+  <div class="footer-motto">Ad astra per ordinem</div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var DATA_BASE = 'https://arxcortex.github.io/arx-research/';
+  var SITE = 'https://arxcortex.io';
+  var TRACK_ORDER = ['chronosphere', 'memeplex', 'standalone'];
+
+  var manifest = null;
+  var manifestPromise = null;
+  var paperCache = {};
+  var activeTrack = 'all';
+  var query = '';
+  var lastRef = {};
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function safeUrl(u) {
+    u = String(u || '').trim();
+    if (/^(https?:|mailto:)/i.test(u)) return u;
+    if (/^\/(?!\/)/.test(u)) return u;
+    if (/^#/.test(u)) return u;
+    return '#';
+  }
+
+  /* Site links: prefer extensionless paths used across arxcortex.io */
+  function siteHref(h) {
+    if (!h) return h;
+    h = h.replace(/^https?:\/\/(www\.)?arxcortex\.io/i, '');
+    h = h.replace(/^\/(memeplex|chronosphere)\.html/, '/$1');
+    return h;
+  }
+
+  /* ---------------- Markdown renderer (self-contained) ---------------- */
+  var seenRefs = {};
+  function inline(src) {
+    var codes = [];
+    var s = String(src);
+    s = s.replace(/\x60([^\x60\n]+)\x60/g, function (_, c) { codes.push(c); return '\u0000C' + (codes.length - 1) + '\u0000'; });
+    s = esc(s);
+    var links = [];
+    s = s.replace(/\[((?:[^\[\]]|\[[^\]]*\])+)\]\(([^)\s]+)\)/g, function (_, text, url) {
+      url = url.replace(/&amp;/g, '&');
+      var href = safeUrl(siteHref(url));
+      var ext = /^https?:/i.test(href) && href.indexOf(SITE) !== 0;
+      links.push('<a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + emphasis(text) + '</a>');
+      return '\u0000L' + (links.length - 1) + '\u0000';
+    });
+    s = s.replace(/(^|[\s(>])(https?:\/\/[^\s<]+[^\s<.,;:!?)\]])/g, function (_, pre, url) {
+      var raw = url.replace(/&amp;/g, '&');
+      links.push('<a href="' + esc(safeUrl(raw)) + '" target="_blank" rel="noopener">' + url + '</a>');
+      return pre + '\u0000L' + (links.length - 1) + '\u0000';
+    });
+    s = s.replace(/\[\^(\w+)\]/g, function (_, n) {
+      seenRefs[n] = (seenRefs[n] || 0) + 1;
+      var idAttr = seenRefs[n] === 1 ? ' id="fnref-' + esc(n) + '"' : '';
+      return '\u0000L' + (links.push('<a class="fnref"' + idAttr + ' href="#fn-' + esc(n) + '" aria-label="Footnote ' + esc(n) + '">' + esc(n) + '</a>') - 1) + '\u0000';
+    });
+    s = emphasis(s);
+    s = s.replace(/\u0000L(\d+)\u0000/g, function (_, i) { return links[+i]; });
+    s = s.replace(/\u0000C(\d+)\u0000/g, function (_, i) { return '<code>' + esc(codes[+i]) + '</code>'; });
+    return s;
+  }
+
+  function emphasis(s) {
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    s = s.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>');
+    s = s.replace(/(^|[\s(])_([^_\n]+)_(?=[\s).,;:]|$)/g, '$1<em>$2</em>');
+    return s;
+  }
+
+  function notesList(footnotes) {
+    return '<ol class="footnotes">' + footnotes.map(function (f) {
+      return '<li id="fn-' + esc(f.n) + '"><span class="fnnum">' + esc(f.n) + '.</span><span>' + inline(f.text) +
+        ' <a class="fnback" href="#fnref-' + esc(f.n) + '" data-fn="' + esc(f.n) + '" aria-label="Back to text, note ' + esc(f.n) + '">↩</a></span></li>';
+    }).join('') + '</ol>';
+  }
+
+  var currentDek = '';
+  function dropDuplicateDek(out) {
+    if (!currentDek) return;
+    var k = out.findIndex(function (x) { return /^<h1>/.test(x); });
+    if (k === -1 || k + 1 >= out.length) return;
+    var m = out[k + 1].match(/^<p><em>([\s\S]*)<\/em><\/p>$/);
+    if (!m) return;
+    var norm = function (x) { var d = document.createElement('div'); d.innerHTML = x; return (d.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); };
+    if (norm(m[1]) === norm(currentDek)) out.splice(k + 1, 1);
+  }
+
+  function renderMarkdown(md) {
+    var lines = md.replace(/\r\n?/g, '\n').split('\n');
+    var out = [];
+    var footnotes = [];
+    seenRefs = {};
+    var i = 0;
+    var section = '';
+    var para = [];
+
+    function flushPara() {
+      if (!para.length) return;
+      var text = para.join(' ').trim();
+      para = [];
+      if (/^\*\*\[.+\]\(.+\)\*\*$/.test(text)) { out.push('<p class="cta">' + inline(text.slice(2, -2)) + '</p>'); return; }
+      if (/^\*\*ΛRX ATLAS\*\* ·/.test(text)) { out.push('<p class="entry-line">' + inline(text) + '</p>'); return; }
+      out.push('<p>' + inline(text) + '</p>');
+    }
+
+    function isBlockStart(l) {
+      return /^\s*$/.test(l) || /^#{1,6}\s/.test(l) || /^\s*([-*+]|\d+\.)\s+/.test(l) || /^\s*(-{3,}|\*{3,})\s*$/.test(l) || /^>/.test(l) || /^\[\^\w+\]:/.test(l);
+    }
+
+    while (i < lines.length) {
+      var line = lines[i];
+
+      // footnote definition (may continue on indented lines)
+      var fn = line.match(/^\[\^(\w+)\]:\s*(.*)$/);
+      if (fn) {
+        flushPara();
+        var body = [fn[2]];
+        while (i + 1 < lines.length && /^(\s{2,}|\t)\S/.test(lines[i + 1])) { body.push(lines[++i].trim()); }
+        footnotes.push({ n: fn[1], text: body.join(' ') });
+        i++;
+        var j = i;
+        while (j < lines.length && /^\s*$/.test(lines[j])) j++;
+        if (j >= lines.length || !/^\[\^\w+\]:/.test(lines[j])) {
+          if (!out.some(function (x) { return /class="sec-notes"/.test(x); }) && section !== 'notes') out.push('<h2 class="sec-notes" id="notes">Notes</h2>');
+          out.push(notesList(footnotes)); footnotes = [];
+        }
+        continue;
+      }
+
+      if (/^\s*$/.test(line)) { flushPara(); i++; continue; }
+
+      var h = line.match(/^(#{1,6})\s+(.*?)\s*#*\s*$/);
+      if (h) {
+        flushPara();
+        var lvl = h[1].length;
+        var label = h[2].trim();
+        if (lvl === 2) {
+          if (/^(notes)$/i.test(label)) section = 'notes';
+          else if (/^(sources|bibliography|works cited)$/i.test(label)) section = 'sources';
+          else section = '';
+          var cls = section ? ' class="sec-' + section + '"' : '';
+          out.push('<h2 id="' + slugify(label) + '"' + cls + '>' + inline(label) + '</h2>');
+        } else if (lvl === 1) {
+          out.push('<h1>' + inline(label) + '</h1>');
+        } else {
+          out.push('<h' + lvl + '>' + inline(label) + '</h' + lvl + '>');
+        }
+        i++; continue;
+      }
+
+      if (/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(line)) { flushPara(); out.push('<hr>'); i++; continue; }
+
+      if (/^>/.test(line)) {
+        flushPara();
+        var q = [];
+        while (i < lines.length && /^>/.test(lines[i])) { q.push(lines[i].replace(/^>\s?/, '')); i++; }
+        out.push('<blockquote><p>' + inline(q.join(' ')) + '</p></blockquote>');
+        continue;
+      }
+
+      var li = line.match(/^(\s*)([-*+]|\d+\.)\s+(.*)$/);
+      if (li) {
+        flushPara();
+        var items = [];
+        while (i < lines.length) {
+          var m = lines[i].match(/^(\s*)([-*+]|\d+\.)\s+(.*)$/);
+          if (m) { items.push({ indent: m[1].length, ordered: /\d/.test(m[2]), num: parseInt(m[2], 10), text: m[3] }); i++; continue; }
+          if (/^\s+\S/.test(lines[i]) && items.length) { items[items.length - 1].text += ' ' + lines[i].trim(); i++; continue; }
+          break;
+        }
+        out.push(renderList(items, 0, section).html);
+        continue;
+      }
+
+      if (!isBlockStart(line)) { para.push(line.trim()); i++; continue; }
+      para.push(line.trim()); i++;
+    }
+    flushPara();
+    dropDuplicateDek(out);
+
+    if (footnotes.length) {
+      if (!out.some(function (x) { return /class="sec-notes"/.test(x); })) out.push('<h2 class="sec-notes" id="notes">Notes</h2>');
+      out.push(notesList(footnotes));
+    }
+    return wrapSections(out.join('\n'));
+  }
+
+  function renderList(items, start, section) {
+    var idx = start;
+    var base = items[idx].indent;
+    var ordered = items[idx].ordered;
+    var tag = ordered ? 'ol' : 'ul';
+    var html = '<' + tag + (ordered && items[idx].num !== 1 ? ' start="' + items[idx].num + '"' : '') + '>';
+    while (idx < items.length && items[idx].indent >= base) {
+      if (items[idx].indent > base) { idx++; continue; }
+      var content = inline(items[idx].text);
+      idx++;
+      if (idx < items.length && items[idx].indent > base) {
+        var sub = renderList(items, idx, section);
+        content += sub.html;
+        idx = sub.next;
+      }
+      html += '<li>' + content + '</li>';
+    }
+    html += '</' + tag + '>';
+    return { html: html, next: idx };
+  }
+
+  /* Wrap Notes and Sources/Bibliography blocks for styling */
+  function wrapSections(html) {
+    return html
+      .replace(/(<h2[^>]*class="sec-notes"[\s\S]*?)(?=<h2|$)/, '<div class="notes">$1</div>')
+      .replace(/(<h2[^>]*class="sec-sources"[\s\S]*?)(?=<div class="notes"|<h2[^>]*class="sec-notes"|$)/, '<div class="sources">$1</div>');
+  }
+
+  function slugify(s) {
+    return String(s).toLowerCase().replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
+  }
+
+  /* ---------------- Data ---------------- */
+  function loadManifest() {
+    if (manifestPromise) return manifestPromise;
+    manifestPromise = fetch(DATA_BASE + 'papers.json', { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!d || !Array.isArray(d.papers)) throw new Error('Unexpected manifest');
+      manifest = d;
+      return d;
+    }).catch(function (e) { manifestPromise = null; throw e; });
+    return manifestPromise;
+  }
+
+  function loadPaper(entry) {
+    if (paperCache[entry.slug]) return Promise.resolve(paperCache[entry.slug]);
+    return fetch(DATA_BASE + entry.file, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (t) { paperCache[entry.slug] = t; return t; });
+  }
+
+  /* ---------------- Library index ---------------- */
+  function trackLabel(id) {
+    var t = (manifest.tracks || []).find(function (x) { return x.id === id; });
+    return t ? t.label : id;
+  }
+
+  function ideaLabel(id) { return id.replace(/_/g, ' '); }
+
+  function badges(p, linked) {
+    var b = [];
+    (p.memeplex_ideas || []).slice(0, linked ? 12 : 3).forEach(function (id) {
+      var href = '/memeplex#i=' + encodeURIComponent(id);
+      b.push(linked ? '<a class="badge" href="' + href + '">Memeplex · ' + esc(ideaLabel(id)) + '</a>'
+                    : '<span class="badge">Memeplex · ' + esc(ideaLabel(id)) + '</span>');
+    });
+    if (!linked && (p.memeplex_ideas || []).length > 3) b.push('<span class="badge">+' + (p.memeplex_ideas.length - 3) + ' more</span>');
+    if (p.memeplex_tour && (p.memeplex_ideas || []).length) {
+      var th = '/memeplex#i=' + encodeURIComponent(p.memeplex_ideas[0]);
+      b.push(linked ? '<a class="badge" href="' + th + '">Memeplex tour · ' + esc(p.memeplex_tour.replace(/-/g, ' ')) + '</a>'
+                    : '<span class="badge">Memeplex tour</span>');
+    }
+    (p.chronosphere_links || []).forEach(function (l) {
+      var href = siteHref(l.href);
+      b.push(linked ? '<a class="badge chrono" href="' + esc(href) + '">' + esc(l.label || 'Chronosphere') + '</a>'
+                    : '<span class="badge chrono">' + esc(l.label || 'Chronosphere') + '</span>');
+    });
+    return b.join('');
+  }
+
+  function matches(p) {
+    if (activeTrack !== 'all' && p.track !== activeTrack) return false;
+    if (!query) return true;
+    var hay = [p.title, p.dek, p.era_span, p.track_label, (p.tags || []).join(' '), (p.memeplex_ideas || []).map(ideaLabel).join(' ')].join(' ').toLowerCase();
+    return query.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+  }
+
+  function renderTracks() {
+    var counts = { all: manifest.papers.length };
+    manifest.papers.forEach(function (p) { counts[p.track] = (counts[p.track] || 0) + 1; });
+    var ids = ['all'].concat(TRACK_ORDER.filter(function (t) { return counts[t]; }));
+    $('tracks').innerHTML = ids.map(function (id) {
+      var label = id === 'all' ? 'All' : trackLabel(id);
+      return '<button type="button" class="track-btn" data-track="' + esc(id) + '" aria-pressed="' + (activeTrack === id) + '">' + esc(label) + '<span class="n">' + counts[id] + '</span></button>';
+    }).join('');
+  }
+
+  function renderLibrary() {
+    if (!manifest) return;
+    renderTracks();
+    var list = manifest.papers.filter(matches);
+    $('result-line').textContent = list.length + (list.length === 1 ? ' paper' : ' papers') + (query ? ' matching “' + query + '”' : '');
+    if (!list.length) { $('library').innerHTML = '<div class="state">No papers match this search.</div>'; return; }
+    var html = '';
+    TRACK_ORDER.concat(Object.keys(manifest.papers.reduce(function (a, p) { a[p.track] = 1; return a; }, {}))).filter(function (v, i, a) { return a.indexOf(v) === i; }).forEach(function (track) {
+      var group = list.filter(function (p) { return p.track === track; });
+      if (!group.length) return;
+      html += '<div class="group" data-track="' + esc(track) + '"><h2 class="group-title">' + esc(trackLabel(track)) + '<span class="n">' + group.length + '</span></h2><div class="cards">';
+      group.forEach(function (p) {
+        html += '<a class="card" href="#p=' + encodeURIComponent(p.slug) + '" data-slug="' + esc(p.slug) + '">' +
+          '<div class="card-meta"><span class="era">' + esc(p.era_span || '') + '</span><span>' + esc(p.read_minutes) + ' min read</span></div>' +
+          '<h3>' + esc(p.title) + '</h3>' +
+          '<p class="dek">' + esc(p.dek) + '</p>' +
+          '<div class="card-foot">' + badges(p, false) + '</div>' +
+          '</a>';
+      });
+      html += '</div></div>';
+    });
+    $('library').innerHTML = html;
+    $('lib-meta').textContent = 'Library · ' + manifest.papers.length + ' papers · Anno Domini MMXXVI';
+  }
+
+  function libraryError() {
+    $('library').innerHTML = '<div class="state error">The library could not be loaded right now. <br><button type="button" id="retry-lib">Try again</button></div>';
+    var b = $('retry-lib'); if (b) b.addEventListener('click', function () { showIndex(); });
+  }
+
+  /* ---------------- Reader ---------------- */
+  function renderReader(p, md) {
+    var meta = '<div class="card-meta"><span>' + esc(p.track_label || trackLabel(p.track)) + '</span><span class="era">' + esc(p.era_span || '') + '</span><span>' + esc(p.read_minutes) + ' min read</span></div>';
+    var links = badges(p, true);
+    if (p.arxstories_url) links += '<a class="badge chrono" href="' + esc(p.arxstories_url) + '" target="_blank" rel="noopener">Arx Stories · ΛRX Atlas</a>';
+    currentDek = p.dek || '';
+    var html = '<article class="paper">' +
+      '<header class="paper-head">' + meta + '<h2>' + esc(p.title) + '</h2>' +
+      (p.dek ? '<p class="dek">' + esc(p.dek) + '</p>' : '') +
+      (links ? '<div class="links">' + links + '</div>' : '') +
+      '<div class="byline">By Arx Cortex</div></header>' +
+      '<div class="prose">' + renderMarkdown(md) + '</div>' +
+      '<div class="paper-end"><a class="btn" href="#" id="back-index-2">← Back to library</a>' +
+      '<span class="lic">Text © 2026 Arx Cortex · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></div>' +
+      '</article>';
+    $('reader-body').innerHTML = html;
+    document.title = p.title + ' | Arx Research';
+    // Drop duplicate leading H1 rendered from Markdown (title already in header)
+  }
+
+  function readerMessage(msg, retrySlug) {
+    $('reader-body').innerHTML = '<div class="state error">' + esc(msg) + (retrySlug ? '<br><button type="button" id="retry-paper">Try again</button>' : '') + '</div>';
+    var b = $('retry-paper');
+    if (b) b.addEventListener('click', function () { openPaper(retrySlug); });
+  }
+
+  function openPaper(slug) {
+    $('index-view').hidden = true;
+    $('reader-view').hidden = false;
+    $('masthead').hidden = true;
+    $('reader-body').innerHTML = '<div class="state">Loading paper…</div>';
+    window.scrollTo(0, 0);
+    loadManifest().then(function () {
+      var p = manifest.papers.find(function (x) { return x.slug === slug; });
+      if (!p) { readerMessage('That paper is not in the library.'); document.title = 'Arx Research | Arx Cortex'; return; }
+      return loadPaper(p).then(function (md) {
+        if (currentSlug() !== slug) return;
+        renderReader(p, md);
+      });
+    }).catch(function () {
+      readerMessage('This paper could not be loaded right now.', slug);
+    });
+  }
+
+  function showIndex() {
+    $('reader-view').hidden = true;
+    $('index-view').hidden = false;
+    $('masthead').hidden = false;
+    document.title = 'Arx Research | Arx Cortex';
+    if (manifest) { renderLibrary(); return; }
+    $('library').innerHTML = '<div class="state" id="lib-loading">Loading the library…</div>';
+    loadManifest().then(renderLibrary).catch(libraryError);
+  }
+
+  function currentSlug() {
+    var m = location.hash.match(/^#p=([^&]+)/);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+
+  function route() {
+    var slug = currentSlug();
+    if (slug) openPaper(slug); else showIndex();
+  }
+
+  /* Smooth-scroll footnote jumps without disturbing the #p= route hash */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.fnref, a.fnback');
+    if (!a) return;
+    ev.preventDefault();
+    var target;
+    if (a.classList.contains('fnback')) {
+      var n = a.getAttribute('data-fn');
+      target = lastRef[n] && document.contains(lastRef[n]) ? lastRef[n] : document.getElementById('fnref-' + n);
+    } else {
+      lastRef[a.textContent.trim()] = a;
+      target = document.getElementById(a.getAttribute('href').slice(1));
+    }
+    if (!target) return;
+    target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    document.querySelectorAll('.flash').forEach(function (x) { x.classList.remove('flash'); });
+    var hl = target.closest('li') && target.classList.contains('fnback') === false && target.tagName === 'LI' ? target : target;
+    hl.classList.add('flash');
+    setTimeout(function () { hl.classList.remove('flash'); }, 1800);
+  });
+
+  $('tracks').addEventListener('click', function (ev) {
+    var b = ev.target.closest('.track-btn');
+    if (!b) return;
+    activeTrack = b.getAttribute('data-track');
+    renderLibrary();
+  });
+  $('q').addEventListener('input', function () { query = this.value.trim(); renderLibrary(); });
+
+  $('copy-link').addEventListener('click', function () {
+    var btn = this;
+    var url = location.href;
+    function done(ok) { btn.textContent = ok ? 'Link copied' : 'Copy failed'; setTimeout(function () { btn.textContent = 'Copy link'; }, 1800); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { fallback(); });
+    } else fallback();
+    function fallback() {
+      try { var ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); var ok = document.execCommand('copy'); ta.remove(); done(ok); }
+      catch (e) { done(false); }
+    }
+  });
+
+  window.addEventListener('hashchange', function () {
+    // footnote anchors never change the route hash; route only on #p= changes
+    route();
+  });
+
+  route();
+})();
+</script>
+<style>.flash { background: rgba(232,153,104,.18) !important; transition: background .3s; border-radius: 2px; }</style>
+</body>
+</html>
