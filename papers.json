@@ -1,0 +1,778 @@
+{
+  "schema_version": 1,
+  "title": "Arx Research",
+  "publisher": "Arx Cortex",
+  "license": "CC BY 4.0",
+  "base_url": "https://arxcortex.github.io/arx-research/",
+  "tracks": [
+    {
+      "id": "memeplex",
+      "label": "Memeplex Idea Lineages"
+    },
+    {
+      "id": "chronosphere",
+      "label": "Chronosphere Era and Tour Essays"
+    },
+    {
+      "id": "standalone",
+      "label": "Standalone Papers"
+    }
+  ],
+  "count": 22,
+  "papers": [
+    {
+      "slug": "1071-the-long-fall-of-constantinople",
+      "title": "The Long Fall of Constantinople",
+      "dek": "Of how the city that held for a thousand years was first emptied by its friends, and only then taken by its enemy.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1071–1453",
+      "date_published": "2026-10-29",
+      "word_count": 1214,
+      "read_minutes": 6,
+      "tags": [
+        "byzantium",
+        "ottomans",
+        "constantinople",
+        "crusades",
+        "venice",
+        "seljuks",
+        "mehmed-ii"
+      ],
+      "memeplex_ideas": [
+        "eastern_orthodoxy",
+        "renaissance_humanism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/fall-of-constantinople"
+        }
+      ],
+      "file": "papers/1071-the-long-fall-of-constantinople.md",
+      "footnotes_count": 0,
+      "sources_count": 16,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1071-the-long-fall-of-constantinople/"
+    },
+    {
+      "slug": "1082-merchant-republics-to-amsterdam-and-london",
+      "title": "Merchant Republics to Amsterdam and London",
+      "dek": "Of how the center of European trade and credit moved north, from Venice and Genoa to Antwerp, Amsterdam and London, carried by wars, defaults and refugees.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1082–1688",
+      "date_published": "2026-10-29",
+      "word_count": 1126,
+      "read_minutes": 5,
+      "tags": [
+        "venice",
+        "genoa",
+        "florence",
+        "antwerp",
+        "amsterdam",
+        "london",
+        "banking",
+        "trade"
+      ],
+      "memeplex_ideas": [
+        "calvinism",
+        "enlightenment_liberalism",
+        "eastern_orthodoxy"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/merchant-republics"
+        }
+      ],
+      "file": "papers/1082-merchant-republics-to-amsterdam-and-london.md",
+      "footnotes_count": 0,
+      "sources_count": 17,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1082-merchant-republics-to-amsterdam-and-london/"
+    },
+    {
+      "slug": "1206-the-mongol-empire",
+      "title": "The Mongol Empire",
+      "dek": "Of how a steppe confederation built the largest land empire yet seen, and broke apart over the rule that made it.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1206–1346",
+      "date_published": "2026-10-29",
+      "word_count": 1204,
+      "read_minutes": 6,
+      "tags": [
+        "mongols",
+        "genghis-khan",
+        "steppe",
+        "silk-road",
+        "yuan",
+        "black-death"
+      ],
+      "memeplex_ideas": [
+        "neo_confucianism",
+        "vajrayana"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/mongol-empire"
+        }
+      ],
+      "file": "papers/1206-the-mongol-empire.md",
+      "footnotes_count": 0,
+      "sources_count": 14,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1206-the-mongol-empire/"
+    },
+    {
+      "slug": "1517-the-reformation-and-its-wars",
+      "title": "The Reformation and Its Wars",
+      "dek": "Of how a friar's protest became a princes' settlement, and why it took 131 years and a continental war to finish.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1517–1648",
+      "date_published": "2026-10-29",
+      "word_count": 1212,
+      "read_minutes": 6,
+      "tags": [
+        "reformation",
+        "luther",
+        "printing",
+        "princes",
+        "holy-roman-empire",
+        "thirty-years-war",
+        "westphalia"
+      ],
+      "memeplex_ideas": [
+        "protestantism",
+        "calvinism",
+        "anglicanism",
+        "anabaptism",
+        "tridentine_catholicism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/reformation"
+        }
+      ],
+      "file": "papers/1517-the-reformation-and-its-wars.md",
+      "footnotes_count": 0,
+      "sources_count": 16,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1517-the-reformation-and-its-wars/"
+    },
+    {
+      "slug": "1757-opium-trade-and-the-qing",
+      "title": "Opium, Trade and the Qing",
+      "dek": "Of how Britain paid for its tea with Indian opium, went to war to keep selling it, and opened China to a century of foreign power.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1757–1901",
+      "date_published": "2026-10-29",
+      "word_count": 1092,
+      "read_minutes": 5,
+      "tags": [
+        "china",
+        "qing",
+        "opium",
+        "east-india-company",
+        "hong-kong",
+        "taiping",
+        "boxers"
+      ],
+      "memeplex_ideas": [
+        "confucian_ethics",
+        "christianity"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/opium-wars"
+        }
+      ],
+      "file": "papers/1757-opium-trade-and-the-qing.md",
+      "footnotes_count": 0,
+      "sources_count": 16,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1757-opium-trade-and-the-qing/"
+    },
+    {
+      "slug": "1763-the-age-of-revolutions",
+      "title": "The Age of Revolutions",
+      "dek": "Of how the cost of winning wars broke three empires, and how revolution passed from Boston to Paris to Saint-Domingue to Caracas.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1763–1824",
+      "date_published": "2026-10-29",
+      "word_count": 1187,
+      "read_minutes": 6,
+      "tags": [
+        "revolution",
+        "american-revolution",
+        "french-revolution",
+        "haiti",
+        "latin-america",
+        "debt",
+        "empire"
+      ],
+      "memeplex_ideas": [
+        "enlightenment_liberalism",
+        "social_contract",
+        "nationalism",
+        "burkean_conservatism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/age-of-revolutions"
+        }
+      ],
+      "file": "papers/1763-the-age-of-revolutions.md",
+      "footnotes_count": 0,
+      "sources_count": 16,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1763-the-age-of-revolutions/"
+    },
+    {
+      "slug": "1885-decolonization",
+      "title": "Decolonization",
+      "dek": "Of how Europe's empires divided Africa and Asia, armed their subjects with the language of self-determination, and lost them within two generations.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1884–1962",
+      "date_published": "2026-10-29",
+      "word_count": 1142,
+      "read_minutes": 5,
+      "tags": [
+        "decolonization",
+        "empire",
+        "self-determination",
+        "india",
+        "indonesia",
+        "algeria",
+        "africa",
+        "suez"
+      ],
+      "memeplex_ideas": [
+        "nationalism",
+        "enlightenment_liberalism",
+        "marxism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/decolonization"
+        }
+      ],
+      "file": "papers/1885-decolonization.md",
+      "footnotes_count": 0,
+      "sources_count": 19,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1885-decolonization/"
+    },
+    {
+      "slug": "30-how-a-jewish-sect-became-romes-religion",
+      "title": "How a Jewish Sect Became Rome's Religion",
+      "dek": "Of how the empire that crucified a Galilean preacher ended, 350 years later, by making his church its only lawful faith.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "c. AD 30–380",
+      "date_published": "2026-10-29",
+      "word_count": 1191,
+      "read_minutes": 6,
+      "tags": [
+        "christianity",
+        "roman-empire",
+        "persecution",
+        "constantine",
+        "nicaea",
+        "theodosius"
+      ],
+      "memeplex_ideas": [
+        "christianity",
+        "apostolic_christianity"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/rise-of-christianity"
+        }
+      ],
+      "file": "papers/30-how-a-jewish-sect-became-romes-religion.md",
+      "footnotes_count": 0,
+      "sources_count": 15,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/30-how-a-jewish-sect-became-romes-religion/"
+    },
+    {
+      "slug": "528bc-how-buddhism-spread",
+      "title": "How Buddhism Spread",
+      "dek": "Of how a wandering teacher's order crossed Asia by winning kings and merchants, and why it grew rich enough for an emperor to seize.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "c. 528 BC–AD 845",
+      "date_published": "2026-10-29",
+      "word_count": 859,
+      "read_minutes": 4,
+      "tags": [
+        "buddhism",
+        "ashoka",
+        "kushan",
+        "silk road",
+        "china",
+        "korea",
+        "japan",
+        "patronage"
+      ],
+      "memeplex_ideas": [
+        "buddhas_dharma",
+        "zen",
+        "shinto"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/buddhism-spreads"
+        }
+      ],
+      "file": "papers/528bc-how-buddhism-spread.md",
+      "footnotes_count": 0,
+      "sources_count": 14,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/528bc-how-buddhism-spread/"
+    },
+    {
+      "slug": "585bc-from-miletus-to-alexandria-greek-philosophy",
+      "title": "From Miletus to Alexandria: Greek Philosophy",
+      "dek": "Of how Greek philosophy began in free trading cities, survived Athens's death sentence on Socrates, and found its safest home on a king's payroll.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "585–283 BC",
+      "date_published": "2026-10-29",
+      "word_count": 933,
+      "read_minutes": 5,
+      "tags": [
+        "philosophy",
+        "miletus",
+        "athens",
+        "socrates",
+        "plato",
+        "aristotle",
+        "alexandria",
+        "patronage"
+      ],
+      "memeplex_ideas": [
+        "platonic_forms",
+        "aristotelian_teleology"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/greek-philosophy"
+        }
+      ],
+      "file": "papers/585bc-from-miletus-to-alexandria-greek-philosophy.md",
+      "footnotes_count": 0,
+      "sources_count": 15,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/585bc-from-miletus-to-alexandria-greek-philosophy/"
+    },
+    {
+      "slug": "600bc-money-and-central-banking",
+      "title": "Money and Central Banking",
+      "dek": "Of how money passed from stamped metal to a government's promise, and how lenders and rulers built the banks that keep it.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "c. 600 BC–AD 1971",
+      "date_published": "2026-10-29",
+      "word_count": 1232,
+      "read_minutes": 6,
+      "tags": [
+        "money",
+        "banking",
+        "central-banks",
+        "florence",
+        "genoa",
+        "amsterdam",
+        "bank-of-england",
+        "bretton-woods"
+      ],
+      "memeplex_ideas": [
+        "neoliberalism",
+        "new_deal_liberalism",
+        "enlightenment_liberalism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/money-and-central-banking"
+        }
+      ],
+      "file": "papers/600bc-money-and-central-banking.md",
+      "footnotes_count": 0,
+      "sources_count": 19,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/600bc-money-and-central-banking/"
+    },
+    {
+      "slug": "610-rise-of-islam-610-750",
+      "title": "Rise of Islam, 610–750",
+      "dek": "Of how a prophet's community in Arabia became a state, defeated two empires, and fought itself over who should rule.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "610–750",
+      "date_published": "2026-10-29",
+      "word_count": 1237,
+      "read_minutes": 6,
+      "tags": [
+        "islam",
+        "caliphate",
+        "umayyads",
+        "abbasids",
+        "conquests",
+        "succession"
+      ],
+      "memeplex_ideas": [
+        "sufism",
+        "falsafa"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/rise-of-islam"
+        }
+      ],
+      "file": "papers/610-rise-of-islam-610-750.md",
+      "footnotes_count": 0,
+      "sources_count": 17,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/610-rise-of-islam-610-750/"
+    },
+    {
+      "slug": "754-papacy-versus-empire",
+      "title": "Papacy Versus Empire",
+      "dek": "Of how popes and emperors made each other, then fought for three centuries over who stood higher, and how kings won.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "754–1417",
+      "date_published": "2026-10-29",
+      "word_count": 1237,
+      "read_minutes": 6,
+      "tags": [
+        "papacy",
+        "holy-roman-empire",
+        "investiture",
+        "canossa",
+        "avignon",
+        "schism",
+        "constance"
+      ],
+      "memeplex_ideas": [
+        "roman_catholicism",
+        "divine_right_of_kings",
+        "catholic_integralism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere tour",
+          "href": "/chronosphere#play/tour/papacy-vs-empire"
+        }
+      ],
+      "file": "papers/754-papacy-versus-empire.md",
+      "footnotes_count": 0,
+      "sources_count": 18,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/754-papacy-versus-empire/"
+    },
+    {
+      "slug": "chronosphere-geo-1757-company-era",
+      "title": "The Company Era: Merchants Who Held the Sword, 1755–1774",
+      "dek": "How chartered companies won sovereign powers from Asian rulers, fought wars on their own account, and came under Parliament's supervision.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1755 to 1774",
+      "date_published": "2026-12-11",
+      "word_count": 3314,
+      "read_minutes": 15,
+      "tags": [
+        "east-india-company",
+        "voc",
+        "hudsons-bay-company",
+        "seven-years-war",
+        "bengal",
+        "qing-china"
+      ],
+      "memeplex_ideas": [],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere Geo lens, era 1757",
+          "href": "/chronosphere#history/1757/globe"
+        }
+      ],
+      "file": "papers/chronosphere-geo-1757-company-era.md",
+      "footnotes_count": 38,
+      "sources_count": 16
+    },
+    {
+      "slug": "chronosphere-geo-2018-the-2010s",
+      "title": "After the Crash: How the 2010s Broke the Post–Cold War Order",
+      "dek": "How the rules of the post-1989 order survived as text and lost force as practice, from Libya and Crimea to Brexit and the trade war with China.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "2011 to 2018",
+      "date_published": "2026-12-11",
+      "word_count": 3331,
+      "read_minutes": 15,
+      "tags": [
+        "2010s",
+        "libya",
+        "crimea",
+        "brexit",
+        "south-china-sea",
+        "trade-war",
+        "russia",
+        "china"
+      ],
+      "memeplex_ideas": [],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere Geo lens, era 2018",
+          "href": "/chronosphere#history/2018/globe"
+        }
+      ],
+      "file": "papers/chronosphere-geo-2018-the-2010s.md",
+      "footnotes_count": 23,
+      "sources_count": 15
+    },
+    {
+      "slug": "chronosphere-religion-1700-confessional-world",
+      "title": "Confessional World, 1700: Who Gets to Define the Faith",
+      "dek": "How rulers' offices decided which version of a faith counted, from Moscow's empty patriarchal chair to the suppression of the Jesuits.",
+      "track": "chronosphere",
+      "track_label": "Chronosphere Era and Tour Essays",
+      "era_span": "1700 to 1788",
+      "date_published": "2026-12-11",
+      "word_count": 3126,
+      "read_minutes": 14,
+      "tags": [
+        "religion",
+        "orthodoxy",
+        "pietism",
+        "jansenism",
+        "chinese-rites",
+        "camisards",
+        "mughal",
+        "wahhabism"
+      ],
+      "memeplex_ideas": [],
+      "memeplex_tour": null,
+      "chronosphere_links": [
+        {
+          "label": "Chronosphere Religion lens, era 1700",
+          "href": "/chronosphere#religion/1700/globe"
+        }
+      ],
+      "file": "papers/chronosphere-religion-1700-confessional-world.md",
+      "footnotes_count": 57,
+      "sources_count": 33
+    },
+    {
+      "slug": "elite-theory-and-regime-cycles",
+      "title": "From the Wheel of Regimes to the Managerial State: Elite Theory and Regime Cycles, Polybius to Neoreaction",
+      "dek": "A sourced lineage from Polybius's cycle of constitutions to the Italian elite theorists, James Burnham, and the online right.",
+      "track": "memeplex",
+      "track_label": "Memeplex Idea Lineages",
+      "era_span": "330 BC to AD 2007",
+      "date_published": "2026-12-11",
+      "word_count": 3434,
+      "read_minutes": 15,
+      "tags": [
+        "elite-theory",
+        "polybius",
+        "machiavelli",
+        "mosca",
+        "pareto",
+        "burnham",
+        "neoreaction"
+      ],
+      "memeplex_ideas": [
+        "mixed_government",
+        "machiavellian_republicanism",
+        "shachtmanism",
+        "paleoconservatism",
+        "neoreaction"
+      ],
+      "memeplex_tour": "elite-theory-and-regime-cycles",
+      "chronosphere_links": [],
+      "file": "papers/elite-theory-and-regime-cycles.md",
+      "footnotes_count": 42,
+      "sources_count": 15
+    },
+    {
+      "slug": "russian-religious-and-cosmic-philosophy",
+      "title": "Wisdom, Resurrection, and Empire: Russian Religious and Cosmic Philosophy, 1523–1997",
+      "dek": "How Russian sophiology, cosmism, the Third Rome and Eurasianism traveled separate roads before later readers fused them into one civilizational creed.",
+      "track": "memeplex",
+      "track_label": "Memeplex Idea Lineages",
+      "era_span": "1523 to 1997",
+      "date_published": "2026-12-11",
+      "word_count": 4149,
+      "read_minutes": 19,
+      "tags": [
+        "russia",
+        "orthodoxy",
+        "sophiology",
+        "russian-cosmism",
+        "eurasianism",
+        "third-rome"
+      ],
+      "memeplex_ideas": [
+        "eastern_orthodoxy",
+        "moscow_third_rome",
+        "slavophilia",
+        "sophiology",
+        "russian_cosmism",
+        "eurasianism",
+        "putinism"
+      ],
+      "memeplex_tour": "wisdom-resurrection-empire",
+      "chronosphere_links": [],
+      "file": "papers/russian-religious-and-cosmic-philosophy.md",
+      "footnotes_count": 58,
+      "sources_count": 13
+    },
+    {
+      "slug": "1516-erasmus-and-the-reformers",
+      "title": "Erasmus and the Reformers",
+      "dek": "Of how a Catholic scholar's rushed Greek New Testament became the working text of the men who broke with Rome, and why he refused to follow them.",
+      "track": "standalone",
+      "track_label": "Standalone Papers",
+      "era_span": "1516–1536",
+      "date_published": "2026-10-29",
+      "word_count": 1047,
+      "read_minutes": 5,
+      "tags": [
+        "erasmus",
+        "humanism",
+        "reformation",
+        "luther",
+        "melanchthon",
+        "zwingli",
+        "tyndale",
+        "calvin",
+        "froben"
+      ],
+      "memeplex_ideas": [
+        "renaissance_humanism",
+        "protestantism",
+        "calvinism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [],
+      "file": "papers/1516-erasmus-and-the-reformers.md",
+      "footnotes_count": 0,
+      "sources_count": 13,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+    },
+    {
+      "slug": "1785-spinoza-to-hegel-the-pantheism-controversy",
+      "title": "Spinoza to Hegel: The Pantheism Controversy",
+      "dek": "Of how a dramatist's private confession, published by a merchant's son to discredit reason, put a banned philosopher at the center of German thought.",
+      "track": "standalone",
+      "track_label": "Standalone Papers",
+      "era_span": "1780–1807",
+      "date_published": "2026-10-29",
+      "word_count": 1101,
+      "read_minutes": 5,
+      "tags": [
+        "spinoza",
+        "lessing",
+        "jacobi",
+        "mendelssohn",
+        "hegel",
+        "pantheism",
+        "german-idealism"
+      ],
+      "memeplex_ideas": [
+        "spinozism",
+        "hegelian_dialectic",
+        "transcendental_idealism"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [],
+      "file": "papers/1785-spinoza-to-hegel-the-pantheism-controversy.md",
+      "footnotes_count": 0,
+      "sources_count": 14,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+    },
+    {
+      "slug": "1954-how-wicca-was-assembled",
+      "title": "How Wicca Was Assembled",
+      "dek": "Of how an Egyptologist's theory, a London magical order, a ceremonial magician's rituals and a retired colonial officer's Masonic habits became a new English religion.",
+      "track": "standalone",
+      "track_label": "Standalone Papers",
+      "era_span": "1921–1957",
+      "date_published": "2026-10-29",
+      "word_count": 1065,
+      "read_minutes": 5,
+      "tags": [
+        "wicca",
+        "gardner",
+        "murray",
+        "golden-dawn",
+        "crowley",
+        "freemasonry",
+        "valiente",
+        "hutton"
+      ],
+      "memeplex_ideas": [
+        "wicca",
+        "hermetic_correspondence"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [],
+      "file": "papers/1954-how-wicca-was-assembled.md",
+      "footnotes_count": 0,
+      "sources_count": 13,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/1954-how-wicca-was-assembled/"
+    },
+    {
+      "slug": "240-mani-and-the-making-of-manichaeism",
+      "title": "Mani and the Making of Manichaeism",
+      "dek": "Of how a boy raised in a Jewish-Christian baptist sect in Mesopotamia built a world religion from Christian, Buddhist and Zoroastrian parts, and presented it to a Persian king.",
+      "track": "standalone",
+      "track_label": "Standalone Papers",
+      "era_span": "c. 220–277",
+      "date_published": "2026-10-29",
+      "word_count": 1085,
+      "read_minutes": 5,
+      "tags": [
+        "mani",
+        "manichaeism",
+        "elcesaites",
+        "sasanian",
+        "shapur",
+        "kartir",
+        "gnosticism",
+        "silk-road"
+      ],
+      "memeplex_ideas": [
+        "manichaeism",
+        "gnostic_dualism",
+        "christianity",
+        "buddhas_dharma"
+      ],
+      "memeplex_tour": null,
+      "chronosphere_links": [],
+      "file": "papers/240-mani-and-the-making-of-manichaeism.md",
+      "footnotes_count": 0,
+      "sources_count": 11,
+      "arxstories_url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+    }
+  ]
+}
