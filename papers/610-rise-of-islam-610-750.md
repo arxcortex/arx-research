@@ -4,47 +4,47 @@
 
 **[Take the tour →](https://arxcortex.io/chronosphere#play/tour/rise-of-islam)**
 
-In the month of Ramadan, according to Muslim tradition, a merchant of Mecca named [Muhammad](https://en.wikipedia.org/wiki/Muhammad) was keeping a retreat in a cave on [Jabal al-Nour](https://en.wikipedia.org/wiki/Jabal_al-Nour), the Mountain of Light.[^1] There, the tradition says, the angel Gabriel appeared and commanded him to recite. Muslims generally place this first revelation in 610, though the exact date is disputed.[^2] Across the next 140 years, how did the community of a prophet in an Arabian trading town become a state stretching from Spain to Central Asia, and why did it fight itself over who should lead it?
+In the month of Ramadan, according to Muslim tradition, a merchant of Mecca named [Muhammad](https://grokipedia.com/page/Muhammad) was keeping a retreat in a cave on [Jabal al-Nour](https://grokipedia.com/page/Jabal_al-Nour), the Mountain of Light.[^1] There, the tradition says, the angel Gabriel appeared and commanded him to recite. Muslims generally place this first revelation in 610, though the exact date is disputed.[^2] Across the next 140 years, how did the community of a prophet in an Arabian trading town become a state stretching from Spain to Central Asia, and why did it fight itself over who should lead it?
 
 ## Flight to Medina
 
-Muhammad's preaching against idols troubled the leaders of [Quraysh](https://en.wikipedia.org/wiki/Quraysh), the tribe that ran Mecca. While his uncle [Abu Talib](https://en.wikipedia.org/wiki/Abu_Talib_ibn_Abd_al-Muttalib) lived, he had protection.[^3] After Abu Talib died, the tradition reports, Mecca's leaders ordered him killed.[^4] In 622, after secret meetings with men of the Aws and Khazraj tribes of Yathrib, Muhammad slipped out of Mecca with his companion [Abu Bakr](https://en.wikipedia.org/wiki/Abu_Bakr).[^5] The emigration, the [Hijrah](https://en.wikipedia.org/wiki/Hijrah), became year one of the Islamic calendar.[^6] In Yathrib, soon called Medina, Muhammad was no longer only a preacher. The townspeople chose him as their leader, and his followers began raiding Meccan caravans.[^7]
+Muhammad's preaching against idols troubled the leaders of [Quraysh](https://grokipedia.com/page/Quraysh), the tribe that ran Mecca. While his uncle [Abu Talib](https://grokipedia.com/page/Abu_Talib_ibn_Abd_al-Muttalib) lived, he had protection.[^3] After Abu Talib died, the tradition reports, Mecca's leaders ordered him killed.[^4] In 622, after secret meetings with men of the Aws and Khazraj tribes of Yathrib, Muhammad slipped out of Mecca with his companion [Abu Bakr](https://grokipedia.com/page/Abu_Bakr).[^5] The emigration, the [Hijrah](https://grokipedia.com/page/Hijrah), became year one of the Islamic calendar.[^6] In Yathrib, soon called Medina, Muhammad was no longer only a preacher. The townspeople chose him as their leader, and his followers began raiding Meccan caravans.[^7]
 
 ## The caravan
 
-Early in 624 a rich Quraysh caravan under [Abu Sufyan](https://en.wikipedia.org/wiki/Abu_Sufyan_ibn_Harb) was returning from the Levant.[^8] Muhammad set out to intercept it. Abu Sufyan changed course and sent to Mecca for help.[^9] On 13 March 624, near the wells of [Badr](https://en.wikipedia.org/wiki/Battle_of_Badr), the Medinans met the relief army and won.[^10] For the tribes of Arabia it showed that the exile from Mecca was now a power.
+Early in 624 a rich Quraysh caravan under [Abu Sufyan](https://grokipedia.com/page/Abu_Sufyan_ibn_Harb) was returning from the Levant.[^8] Muhammad set out to intercept it. Abu Sufyan changed course and sent to Mecca for help.[^9] On 13 March 624, near the wells of [Badr](https://grokipedia.com/page/Battle_of_Badr), the Medinans met the relief army and won.[^10] For the tribes of Arabia it showed that the exile from Mecca was now a power.
 
 ## Mecca opens its gates
 
-In 628 the two sides signed the ten-year [Treaty of Hudaybiyyah](https://en.wikipedia.org/wiki/Treaty_of_Hudaybiyyah).[^11] When an ally of Quraysh attacked an ally of the Muslims, the treaty broke, and in December 629 or January 630 Muhammad's forces advanced on Mecca.[^12] The city fell with little fighting, ending the long war with Quraysh.[^13] Abu Sufyan, once Muhammad's chief opponent, joined the new order. His family, the Umayyads, would matter later: his son Mu'awiya opposed Muhammad alongside him and later governed Syria for their kinsman, Caliph Uthman.[^14]
+In 628 the two sides signed the ten-year [Treaty of Hudaybiyyah](https://grokipedia.com/page/Treaty_of_al-Hudaybiya).[^11] When an ally of Quraysh attacked an ally of the Muslims, the treaty broke, and in December 629 or January 630 Muhammad's forces advanced on Mecca.[^12] The city fell with little fighting, ending the long war with Quraysh.[^13] Abu Sufyan, once Muhammad's chief opponent, joined the new order. His family, the Umayyads, would matter later: his son Mu'awiya opposed Muhammad alongside him and later governed Syria for their kinsman, Caliph Uthman.[^14]
 
 ## The question of succession
 
-Muhammad died in 632 without a successor whom all accepted. While his cousin and son-in-law [Ali](https://en.wikipedia.org/wiki/Ali) and the family were still at the funeral, leaders met at the [Saqifah](https://en.wikipedia.org/wiki/Saqifah), a hall in Medina, and chose Abu Bakr as caliph.[^15] Sunni Muslims hold that Muhammad left the choice to the community. Shia Muslims hold that he had already designated Ali. The two readings of that afternoon would divide the faith for good.[^16]
+Muhammad died in 632 without a successor whom all accepted. While his cousin and son-in-law [Ali](https://grokipedia.com/page/Ali) and the family were still at the funeral, leaders met at the [Saqifah](https://grokipedia.com/page/Saqifa), a hall in Medina, and chose Abu Bakr as caliph.[^15] Sunni Muslims hold that Muhammad left the choice to the community. Shia Muslims hold that he had already designated Ali. The two readings of that afternoon would divide the faith for good.[^16]
 
 ## Two empires fall
 
-Abu Bakr and his successor [Umar](https://en.wikipedia.org/wiki/Umar) turned the tribes' energy outward, against two empires that had exhausted each other in the war of 602–628.[^17] In August 636, near the [Yarmuk River](https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk), an Arab army defeated a large Byzantine force sent by Emperor [Heraclius](https://en.wikipedia.org/wiki/Heraclius), ending Byzantine rule in Syria.[^18] In the east, Persian armies lost battle after battle. The last Sasanian king, [Yazdegerd III](https://en.wikipedia.org/wiki/Yazdegerd_III), fled east and in 651 was killed by a miller near [Merv](https://en.wikipedia.org/wiki/Merv), possibly at the urging of the local governor.[^19] The last pre-Islamic Iranian empire was gone.[^20]
+Abu Bakr and his successor [Umar](https://grokipedia.com/page/Umar) turned the tribes' energy outward, against two empires that had exhausted each other in the war of 602–628.[^17] In August 636, near the [Yarmuk River](https://grokipedia.com/page/Battle_of_the_Yarmuk), an Arab army defeated a large Byzantine force sent by Emperor [Heraclius](https://grokipedia.com/page/Heraclius), ending Byzantine rule in Syria.[^18] In the east, Persian armies lost battle after battle. The last Sasanian king, [Yazdegerd III](https://grokipedia.com/page/Yazdegerd_III), fled east and in 651 was killed by a miller near [Merv](https://grokipedia.com/page/Merv), possibly at the urging of the local governor.[^19] The last pre-Islamic Iranian empire was gone.[^20]
 
 ## The first civil war
 
-The conquests brought vast revenue, and the revenue raised the stakes of leadership. Umar's successor [Uthman](https://en.wikipedia.org/wiki/Uthman) was accused of favoring his kin and was killed by rebels in 656.[^21] Ali became caliph, but his rule was clouded by the unpunished murder.[^22] [Aisha](https://en.wikipedia.org/wiki/Aisha), Muhammad's widow, and the Companions Talha and Zubayr rose against him.[^23] So did Uthman's kinsman [Mu'awiya](https://en.wikipedia.org/wiki/Mu%27awiya_I), governor of Syria.[^24] After an arbitration at Siffin, some of Ali's own men broke away as the [Kharijites](https://en.wikipedia.org/wiki/Kharijites).[^25] In January 661 one of them killed Ali in the mosque at Kufa.[^26]
+The conquests brought vast revenue, and the revenue raised the stakes of leadership. Umar's successor [Uthman](https://grokipedia.com/page/Uthman) was accused of favoring his kin and was killed by rebels in 656.[^21] Ali became caliph, but his rule was clouded by the unpunished murder.[^22] [Aisha](https://grokipedia.com/page/Aisha), Muhammad's widow, and the Companions Talha and Zubayr rose against him.[^23] So did Uthman's kinsman [Mu'awiya](https://grokipedia.com/page/Mu%27awiya_I), governor of Syria.[^24] After an arbitration at Siffin, some of Ali's own men broke away as the [Kharijites](https://grokipedia.com/page/Kharijites).[^25] In January 661 one of them killed Ali in the mosque at Kufa.[^26]
 
 ## A dynasty in Damascus
 
-Mu'awiya, ruling from Syria, now held the caliphate. Before he died in 680 he named his son [Yazid](https://en.wikipedia.org/wiki/Yazid_I) as successor, making the office hereditary.[^27] The son of Abu Sufyan, Muhammad's old enemy, had founded the [Umayyad dynasty](https://en.wikipedia.org/wiki/Umayyad_Caliphate).[^28]
+Mu'awiya, ruling from Syria, now held the caliphate. Before he died in 680 he named his son [Yazid](https://grokipedia.com/page/Yazid_I) as successor, making the office hereditary.[^27] The son of Abu Sufyan, Muhammad's old enemy, had founded the [Umayyad dynasty](https://grokipedia.com/page/Umayyad_Caliphate).[^28]
 
 ## Karbala
 
-Ali's son [Husayn](https://en.wikipedia.org/wiki/Husayn_ibn_Ali), the Prophet's grandson, refused to swear allegiance to Yazid.[^29] Letters from Kufa promised him support.[^30] He set out with a small band. On 10 October 680, the tenth of Muharram, Umayyad forces surrounded and killed him and his companions at [Karbala](https://en.wikipedia.org/wiki/Battle_of_Karbala) in Iraq.[^31] Shia Muslims mourn the day as Ashura.[^32] For them Karbala became the founding sacrifice of their faith, and a charge against Umayyad legitimacy that never faded.[^33]
+Ali's son [Husayn](https://grokipedia.com/page/Husayn_ibn_Ali), the Prophet's grandson, refused to swear allegiance to Yazid.[^29] Letters from Kufa promised him support.[^30] He set out with a small band. On 10 October 680, the tenth of Muharram, Umayyad forces surrounded and killed him and his companions at [Karbala](https://grokipedia.com/page/Battle_of_Karbala) in Iraq.[^31] Shia Muslims mourn the day as Ashura.[^32] For them Karbala became the founding sacrifice of their faith, and a charge against Umayyad legitimacy that never faded.[^33]
 
 ## To the edge of Europe
 
-The dynasty itself grew stronger. In 711, under Caliph [al-Walid I](https://en.wikipedia.org/wiki/Al-Walid_I), the commander [Tariq ibn Ziyad](https://en.wikipedia.org/wiki/Tariq_ibn_Ziyad) crossed from North Africa and defeated the Visigothic king [Roderic](https://en.wikipedia.org/wiki/Roderic) that July.[^34] The caliphate now reached into western Europe.
+The dynasty itself grew stronger. In 711, under Caliph [al-Walid I](https://grokipedia.com/page/Al-Walid_I), the commander [Tariq ibn Ziyad](https://grokipedia.com/page/Tariq_ibn_Ziyad) crossed from North Africa and defeated the Visigothic king [Roderic](https://grokipedia.com/page/Roderic) that July.[^34] The caliphate now reached into western Europe.
 
 ## The black banners
 
-Size bred resentment. Converts who were not Arabs, the *[mawali](https://en.wikipedia.org/wiki/Mawla)*, often still paid the poll tax levied on non-Muslims and remained second-class,[^35] and even many Arabs resented Umayyad rule.[^36] A succession crisis in 744 set off a third civil war.[^37] A movement in Khurasan, organized by [Abu Muslim](https://en.wikipedia.org/wiki/Abu_Muslim), rose in the name of the [Abbasids](https://en.wikipedia.org/wiki/Abbasid_Caliphate), descendants of Muhammad's uncle al-Abbas.[^38] On 25 January 750, on the Great Zab River in Iraq, they defeated the last Umayyad caliph, [Marwan II](https://en.wikipedia.org/wiki/Marwan_II).[^39]
+Size bred resentment. Converts who were not Arabs, the *[mawali](https://grokipedia.com/page/Mawla)*, often still paid the poll tax levied on non-Muslims and remained second-class,[^35] and even many Arabs resented Umayyad rule.[^36] A succession crisis in 744 set off a third civil war.[^37] A movement in Khurasan, organized by [Abu Muslim](https://grokipedia.com/page/Abu_Muslim), rose in the name of the [Abbasids](https://grokipedia.com/page/Abbasid_Caliphate), descendants of Muhammad's uncle al-Abbas.[^38] On 25 January 750, on the Great Zab River in Iraq, they defeated the last Umayyad caliph, [Marwan II](https://grokipedia.com/page/Marwan_II).[^39]
 
 ## Weighing the evidence
 
@@ -56,53 +56,58 @@ How did a prophet's community become an empire, and why did it fight itself? The
 
 **[Take the tour →](https://arxcortex.io/chronosphere#play/tour/rise-of-islam)**
 
-
 ## Notes
 
-[^1]: "Muhammad's first revelation," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Muhammad%27s_first_revelation. "while isolating at the Cave of Hira during a retreat to Jabal al-Nour near Mecca, Muhammad was visited by the angel Gabriel."
-[^2]: "Muhammad's first revelation," Wikipedia. "the exact date of Muhammad's first revelation is disputed, but it is generally believed by Muslims to have occurred in 610."
-[^3]: "Hijrah," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Hijrah. "Abu Talib, Muhammad's uncle, who supported him amidst the leaders of Mecca, died."
-[^4]: "Hijrah," Wikipedia. "Finally, the leaders of Mecca ordered the assassination of Muhammad."
-[^5]: "Hijrah," Wikipedia. "In May 622, after having convened twice with members of the Medinan tribes of Aws and Khazraj at al-'Aqabah near Mina, Muhammad secretly left his home in Mecca to emigrate to their city, along with his friend, father-in-law and companion Abu Bakr."
-[^6]: "Hijrah," Wikipedia. The emigration marks the first year of the Islamic calendar.
-[^7]: "Hijrah," Wikipedia. The Medinans accepted Islam, "with Muhammad as their leader"; "Beginning in January 623, Muhammad led several raids against Meccan caravans."
-[^8]: "Battle of Badr," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Battle_of_Badr. "In early 624, a caravan of the Quraysh led by Abu Sufyan ibn Harb carrying wealth and goods from the Levant ... was returning to Mecca."
-[^9]: "Battle of Badr," Wikipedia. "Abu Sufyan, learning of the Muslim plan to ambush his caravan, changed course."
-[^10]: "Battle of Badr," Wikipedia. The battle "was fought on 13 March" 624.
-[^11]: "Conquest of Mecca," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Conquest_of_Mecca. "In 628, the Quraysh tribe of Mecca and the Muslims in Medina entered into a 10-year pact called the Treaty of Hudaybiyyah."
-[^12]: "Conquest of Mecca," Wikipedia. "in 630 (8 A.H.), the Treaty of Hudaybiyyah was breached as a result of the aggression of the Banu Bakr, a confederate of the Quraysh, against the Banu Khuza'ah," allies of the Muslims; the advance came "in December 629 or January 630."
-[^13]: "Conquest of Mecca," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Conquest_of_Mecca. The city offered "minimal resistance."
-[^14]: "Mu'awiya I," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Mu%27awiya_I. "Mu'awiya and his father Abu Sufyan had opposed Muhammad"; Mu'awiya became "governor of Syria during the reign of his Umayyad kinsman, Caliph Uthman."
-[^15]: "Saqifah," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Saqifah. The Saqifa was an assembly in 632 "at which Abu Bakr was chosen as his successor"; "Ali and a large number of Muhammad's family were still at the prophet's funeral."
-[^16]: "Saqifah," Wikipedia. "Sunni Muslims hold that Muhammad left the choice of his successor to the community ... Shia Muslims maintain that Ali had already been designated as Muhammad's successor."
-[^17]: "Byzantine–Sasanian War of 602–628," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628. The war exhausted both empires before the Arab conquests.
-[^18]: "Battle of the Yarmuk," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk. The battle "lasted for six days in August 636, near the Yarmouk River"; Heraclius "had sent a massive expedition to the Levant in May 636."
-[^19]: "Yazdegerd III," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Yazdegerd_III. "Yazdegerd was eventually killed by a miller near Merv in 651, possibly at the instigation of the local margrave."
-[^20]: "Yazdegerd III," Wikipedia. His death "marked the end of the last pre-Islamic Iranian" empire.
-[^21]: "First Fitna," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/First_Fitna. "During the final years of Uthman's caliphate, he was accused of nepotism and killed by rebels in 656."
-[^22]: "First Fitna," Wikipedia. Ali's "accession was immediately clouded by the unresolved murder of his predecessor."
-[^23]: "First Fitna," Wikipedia. "Aisha, Talha, and Zubayr represented the initial opposition to Ali's rule."
-[^24]: "First Fitna," Wikipedia. The opposition included "Mu'awiya's Umayyad partisans in Syria."
-[^25]: "First Fitna," Wikipedia. The Kharijites "seceded from Ali's camp following the arbitration at Siffin."
-[^26]: "First Fitna," Wikipedia. "In January 661, while praying at the Great Mosque of Kufa, Ali was assassinated by the Kharijite Abd al-Rahman ibn Muljam."
-[^27]: "Mu'awiya I," Wikipedia. Mu'awiya ruled "from 661 until his death in 680"; he "nominated his own son Yazid I as his successor, making the caliphate hereditary."
-[^28]: "Mu'awiya I," Wikipedia. Mu'awiya "was the founder of the Umayyad Caliphate."
-[^29]: "Battle of Karbala," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Battle_of_Karbala. "Yazid demanded allegiance from Husayn and the other dissidents. Husayn refused."
-[^30]: "Battle of Karbala," Wikipedia. "the residents of Kufa ... sent him numerous letters inviting him to overthrow Umayyad rule."
-[^31]: "Battle of Karbala," Wikipedia. The battle was fought on 10 October 680; Husayn traveled "with about 72 men."
-[^32]: "Battle of Karbala," Wikipedia. The day of his death is commemorated as Ashura, the tenth of Muharram.
-[^33]: "Battle of Karbala," Wikipedia. Later partisans raised the slogan "Revenge for Husayn."
-[^34]: "Umayyad conquest of Hispania," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Umayyad_conquest_of_Hispania. "During the reign of the sixth Umayyad caliph al-Walid I (r. 705–715), military commander Tariq ibn Ziyad departed from North Africa" in 711, "after defeating King Roderic at the Battle of Guadalete in July the same year."
-[^35]: "Mawla," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Mawla. Converts paid a "poll tax despite their Muslim status," and "formal second-class distinctions lingered."
-[^36]: "Abbasid Revolution," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Abbasid_Revolution. Non-Arab converts "still had to pay the jizya."
-[^37]: "Abbasid Revolution," Wikipedia. "A succession crisis in 744 led to the Third Fitna."
-[^38]: "Abbasid Revolution," Wikipedia. The revolution "was led by the Abbasid dynasty, descendants of al-ʿAbbas ibn ʿAbd al-Muṭṭalib, an uncle of the Islamic prophet Muhammad"; "Abu Muslim, who directed the uprising in Khurāsān, played a decisive organizational and military role."
-[^39]: "Battle of the Zab," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Battle_of_the_Zab. The battle "took place on January 25, 750, on the banks of the Great Zab"; Marwan II faced the Abbasid force.
-[^40]: "Muhammad's first revelation," Wikipedia. The date is disputed within the tradition.
-[^41]: "Saqifah," Wikipedia. "the reports of the Sunni Ibn Sa'd ... reflect the Sunni beliefs, while those authors with Shia sympathies favored their views"; the article reports that Jafri regarded Ibn Sa'd as a pioneer of a technique "which preserves only the best qualities of companions."
+[^1]: Qur'an 96 (Surah al-'Alaq), Quran.com, https://quran.com/al-alaq; Ibn Ishaq, *The Life of Muhammad* (*Sirat Rasul Allah*), trans. Alfred Guillaume (Oxford: Oxford University Press, 1955), Internet Archive, https://archive.org/details/TheLifeOfMohammedGuillaume; "Jabal al-Nour," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Jabal_al-Nour.
+[^2]: "Muhammad's first revelation," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Muhammad%27s_first_revelation; "Muhammad," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Muhammad. Classical Islamic tradition places the first revelation in Ramadan 610 AD.
+[^3]: "Abu Talib ibn Abd al-Muttalib," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Abu_Talib_ibn_Abd_al-Muttalib; "Quraysh," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Quraysh. As head of the Banu Hashim clan, Abu Talib shielded Muhammad against Quraysh hostility until his death in 619 AD.
+[^4]: Ibn Ishaq, *The Life of Muhammad*, trans. Guillaume; "Hijrah," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Hijrah.
+[^5]: "Abu Bakr," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Abu_Bakr; "Hijrah," Grokipedia. Muhammad and Abu Bakr left Mecca secretly for Yathrib (Medina) in 622 AD.
+[^6]: "Hijrah," Grokipedia. Caliph Umar later established the year of the Hijrah (622 AD) as the epoch of the Islamic lunar calendar.
+[^7]: "Muhammad," Grokipedia; "Battle of Badr," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Battle_of_Badr.
+[^8]: "Abu Sufyan ibn Harb," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Abu_Sufyan_ibn_Harb; "Battle of Badr," Grokipedia. In March 624 AD Abu Sufyan led a richly laden Quraysh caravan back from Syria.
+[^9]: "Abu Sufyan ibn Harb," Grokipedia; "Battle of Badr," Grokipedia. Abu Sufyan diverted the caravan toward the coast and summoned a Quraysh relief force from Mecca.
+[^10]: "Battle of Badr," Grokipedia; Ibn Ishaq, *The Life of Muhammad*, trans. Guillaume. The victory at Badr in 624 AD killed senior Quraysh leaders and established Medina as a military power.
+[^11]: "Treaty of al-Hudaybiya," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Treaty_of_al-Hudaybiya. Negotiated in 628 AD, the truce between Medina and Quraysh lasted until Meccan allies broke it two years later.
+[^12]: "Conquest of Mecca," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Conquest_of_Mecca. Muhammad marched on Mecca in December 629 / January 630 AD with an army traditionally estimated at 10,000.
+[^13]: "Conquest of Mecca," Grokipedia. Most Meccans surrendered under a general amnesty and entered the Muslim community.
+[^14]: "Abu Sufyan ibn Harb," Grokipedia; "Mu'awiya I," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Mu%27awiya_I. Abu Sufyan's sons Yazid and Mu'awiya became senior commanders and governors of Syria.
+[^15]: "Saqifa," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Saqifa; "Abu Bakr," Grokipedia; "Ali," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Ali. Following Muhammad's death in June 632 AD, Muhajirun and Ansar met at the Saqifa of Banu Sa'ida and pledged allegiance to Abu Bakr.
+[^16]: "Saqifa," Grokipedia; "Ali," Grokipedia. The dispute between supporters of Abu Bakr's selection and those who held Ali ibn Abi Talib to be Muhammad's rightful successor became the root of the Sunni-Shia split.
+[^17]: "Byzantine–Sasanian War of 602–628," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628; "Early Muslim conquests," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Early_Muslim_conquests. Twenty-six years of total war left both empires militarily and fiscally depleted.
+[^18]: Al-Baladhuri, *Kitab Futuh al-Buldan* (*The Battle of the Yarmuk (636) and After*), trans. Philip Khuri Hitti, Internet Medieval Sourcebook, Fordham University, https://sourcebooks.fordham.edu/source/yarmuk.asp; "Battle of the Yarmuk," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Battle_of_the_Yarmuk; "Heraclius," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Heraclius; "Umar," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Umar. Al-Baladhuri records that "the Byzantine emperor Heraclius gathered a large army which met the Muslim army at the Battle of the Yarmuk" in 636 AD.
+[^19]: "Yazdegerd III," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Yazdegerd_III; "Merv," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Merv. After the defeats at al-Qadisiyya and Nihawand, the last Sasanian shah fled east and was murdered near Merv in 651 AD.
+[^20]: "Yazdegerd III," Grokipedia; "Early Muslim conquests," Grokipedia.
+[^21]: "Uthman," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Uthman; "Rashidun Caliphate," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Rashidun_Caliphate. Provincial rebels besieged Uthman's house in Medina and assassinated him in June 656 AD.
+[^22]: "First Fitna," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/First_Fitna; "Ali," Grokipedia. Demands for vengeance against Uthman's killers fractured Ali's caliphate from its outset.
+[^23]: "Aisha," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Aisha; "First Fitna," Grokipedia. Ali defeated the coalition of Aisha, Talha, and Zubayr at the Battle of the Camel near Basra in December 656 AD.
+[^24]: "Mu'awiya I," Grokipedia; "First Fitna," Grokipedia. Ali and Mu'awiya fought the inconclusive Battle of Siffin in 657 AD before agreeing to arbitration.
+[^25]: "Kharijites," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Kharijites. Dissidents who rejected human arbitration seceded from Ali's camp and were defeated by him at Nahrawan in 658 AD.
+[^26]: "Ali," Grokipedia; "Kharijites," Grokipedia. The Kharijite assassin Ibn Muljam struck Ali with a poisoned sword during dawn prayers in January 661 AD.
+[^27]: "Yazid I," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Yazid_I; "Mu'awiya I," Grokipedia. Before his death in 680 AD, Mu'awiya secured oaths of allegiance to his son Yazid.
+[^28]: "Umayyad Caliphate," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Umayyad_Caliphate. Ruling from Damascus (661–750 AD), the Umayyads transformed the caliphate into a hereditary dynastic empire.
+[^29]: "Husayn ibn Ali," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Husayn_ibn_Ali. Husayn rejected Yazid's succession and departed Medina for Mecca and then Iraq.
+[^30]: "Husayn ibn Ali," Grokipedia; "Battle of Karbala," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Battle_of_Karbala.
+[^31]: "Battle of Karbala," Grokipedia; "Husayn ibn Ali," Grokipedia. Umayyad troops under Umar ibn Sa'd surrounded and killed Husayn and his small band on 10 October 680 AD.
+[^32]: "Battle of Karbala," Grokipedia. The tenth of Muharram (Ashura) became the central annual commemoration of Shia Islam.
+[^33]: "Battle of Karbala," Grokipedia; "Umayyad Caliphate," Grokipedia.
+[^34]: Ibn Abd-el-Hakem, *History of the Conquest of Spain*, trans. John Harris Jones, Internet Medieval Sourcebook, Fordham University, https://sourcebooks.fordham.edu/source/conqspain.asp; "Al-Walid I," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Al-Walid_I; "Tariq ibn Ziyad," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Tariq_ibn_Ziyad; "Roderic," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Roderic. Tariq ibn Ziyad crossed the strait in 711 AD and defeated the Visigothic king Roderic at Guadalete.
+[^35]: "Mawla," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Mawla; "Umayyad Caliphate," Grokipedia. Non-Arab converts (*mawali*) frequently faced continued taxation and subordinate social status under Umayyad fiscal policy.
+[^36]: "Abbasid Revolution," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Abbasid_Revolution; "Umayyad Caliphate," Grokipedia. Tribal rivalries between Qays and Yaman alongside *mawali* grievances eroded Umayyad cohesion.
+[^37]: "Umayyad Caliphate," Grokipedia; "Abbasid Revolution," Grokipedia. The murder of al-Walid II in 744 AD triggered the Third Fitna.
+[^38]: "Abu Muslim," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Abu_Muslim; "Abbasid Caliphate," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Abbasid_Caliphate; "Abbasid Revolution," Grokipedia. Abu Muslim raised the black banners of the Abbasid movement in Khurasan in 747 AD.
+[^39]: "Battle of the Zab," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Battle_of_the_Zab; "Marwan II," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Marwan_II. Abbasid forces routed Marwan II at the Greater Zab River in January 750 AD, ending Umayyad rule in the East.
+[^40]: "Muhammad's first revelation," Grokipedia; Ibn Ishaq, *The Life of Muhammad*, trans. Guillaume. No contemporary seventh-century documentary record fixes the exact day of the first revelation.
+[^41]: "Saqifa," Grokipedia; "First Fitna," Grokipedia. Surviving Arabic chronicles were compiled in the Abbasid era, more than a century after the events they narrate.
 
 ## Bibliography
 
-Grokipedia. "Conquest of Mecca"; "Mawla." Accessed December 21, 2026. https://grokipedia.com/.
+Al-Baladhuri. *Kitab Futuh al-Buldan* (*The Battle of the Yarmuk (636) and After*). Translated by Philip Khuri Hitti. Internet Medieval Sourcebook, Fordham University. https://sourcebooks.fordham.edu/source/yarmuk.asp.
 
-Wikipedia. "Abbasid Revolution"; "Battle of Badr"; "Battle of Karbala"; "Battle of the Yarmuk"; "Battle of the Zab"; "Byzantine–Sasanian War of 602–628"; "Conquest of Mecca"; "First Fitna"; "Hijrah"; "Mu'awiya I"; "Muhammad's first revelation"; "Saqifah"; "Umayyad conquest of Hispania"; "Yazdegerd III." Accessed December 21, 2026. https://en.wikipedia.org/.
+Grokipedia. "Abbasid Caliphate"; "Abbasid Revolution"; "Abu Bakr"; "Abu Muslim"; "Abu Sufyan ibn Harb"; "Abu Talib ibn Abd al-Muttalib"; "Aisha"; "Al-Walid I"; "Ali"; "Battle of Badr"; "Battle of Karbala"; "Battle of the Yarmuk"; "Battle of the Zab"; "Byzantine–Sasanian War of 602–628"; "Conquest of Mecca"; "Early Muslim conquests"; "First Fitna"; "Heraclius"; "Hijrah"; "Husayn ibn Ali"; "Jabal al-Nour"; "Kharijites"; "Marwan II"; "Mawla"; "Merv"; "Mu'awiya I"; "Muhammad"; "Muhammad's first revelation"; "Quraysh"; "Rashidun Caliphate"; "Roderic"; "Saqifa"; "Tariq ibn Ziyad"; "Treaty of al-Hudaybiya"; "Umar"; "Umayyad Caliphate"; "Uthman"; "Yazdegerd III"; "Yazid I." Accessed December 21, 2026. https://grokipedia.com/.
+
+Ibn Abd-el-Hakem. *History of the Conquest of Spain*. Translated by John Harris Jones. Internet Medieval Sourcebook, Fordham University. https://sourcebooks.fordham.edu/source/conqspain.asp.
+
+Ibn Ishaq. *The Life of Muhammad* (*Sirat Rasul Allah*). Translated by Alfred Guillaume. Oxford: Oxford University Press, 1955. Internet Archive. https://archive.org/details/TheLifeOfMohammedGuillaume.
+
+Qur'an 96 (Surah al-'Alaq). Quran.com. https://quran.com/al-alaq.

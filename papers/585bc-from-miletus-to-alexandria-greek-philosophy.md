@@ -4,43 +4,43 @@
 
 **[Take the tour →](https://arxcortex.io/chronosphere#play/tour/greek-philosophy)**
 
-In 323 BC news reached Athens that [Alexander the Great](https://en.wikipedia.org/wiki/Alexander_the_Great) was dead. Athens had been under Macedonian rule, and [Aristotle](https://en.wikipedia.org/wiki/Aristotle), Alexander's old tutor and a man with Macedonian ties, was denounced for impiety.[^1] He left for his mother's family estate at [Chalcis](https://en.wikipedia.org/wiki/Chalcis) on Euboea, saying, the story goes, that he would not let the Athenians "sin twice against philosophy."[^2] He died there the next year.[^3] The first sin was the death of [Socrates](https://en.wikipedia.org/wiki/Socrates) in 399.[^4] This tour asks how Greek philosophy, born in free trading cities, came to depend on the protection of kings.
+In 323 BC news reached Athens that [Alexander the Great](https://grokipedia.com/page/Alexander_the_Great) was dead. Athens had been under Macedonian rule, and [Aristotle](https://plato.stanford.edu/entries/aristotle/), Alexander's old tutor and a man with Macedonian ties, was denounced for impiety.[^1] He left for his mother's family estate at [Chalcis](https://grokipedia.com/page/Chalcis) on Euboea, saying, the story goes, that he would not let the Athenians "sin twice against philosophy."[^2] He died there the next year.[^3] The first sin was the death of [Socrates](https://plato.stanford.edu/entries/socrates/) in 399.[^4] This tour asks how Greek philosophy, born in free trading cities, came to depend on the protection of kings.
 
 ## The eclipse
 
-It begins in [Miletus](https://en.wikipedia.org/wiki/Miletus), a rich Ionian port. According to [Herodotus](https://en.wikipedia.org/wiki/Herodotus), writing about 150 years later,[^5] [Thales](https://en.wikipedia.org/wiki/Thales_of_Miletus) predicted a solar eclipse that halted a battle between the Medes and the Lydians. The only eclipse that fits is that of 28 May 585 BC.[^6] Modern scholars doubt the prediction.[^7] What Thales did attempt was to explain nature without myth. He held that everything came from a single substance, water.[^8]
+It begins in [Miletus](https://grokipedia.com/page/Miletus), a rich Ionian port. According to [Herodotus](https://grokipedia.com/page/Herodotus), writing about 150 years later,[^5] [Thales](https://iep.utm.edu/thales/) predicted a solar eclipse that halted a battle between the Medes and the Lydians. The only eclipse that fits is that of 28 May 585 BC.[^6] Modern scholars doubt the prediction.[^7] What Thales did attempt was to explain nature without myth. He held that everything came from a single substance, water.[^8]
 
 ## The brotherhood
 
-The question traveled west with Greek colonists. [Pythagoras](https://en.wikipedia.org/wiki/Pythagoras), from Samos, settled around 530 BC at Croton in southern Italy and founded a school whose initiates were said to be sworn to secrecy.[^9] Philosophy here was also a way of life and a political club. After about 510 his followers clashed with supporters of democracy, and their meeting houses were burned.[^10]
+The question traveled west with Greek colonists. [Pythagoras](https://plato.stanford.edu/entries/pythagoras/), from Samos, settled around 530 BC at Croton in southern Italy and founded a school whose initiates were said to be sworn to secrecy.[^9] Philosophy here was also a way of life and a political club. After about 510 his followers clashed with supporters of democracy, and their meeting houses were burned.[^10]
 
 ## The one
 
-Up the coast at Elea, [Parmenides](https://en.wikipedia.org/wiki/Parmenides), from a wealthy family,[^11] argued that change is an illusion and only reason grasps what truly is.[^12] Plato later imagined him visiting Athens at 65, when Socrates was young.[^13] Whether or not they met, the argument about being and change reached Athens.
+Up the coast at Elea, [Parmenides](https://plato.stanford.edu/entries/parmenides/), from a wealthy family,[^11] argued that change is an illusion and only reason grasps what truly is.[^12] Plato later imagined him visiting Athens at 65, when Socrates was young.[^13] Whether or not they met, the argument about being and change reached Athens.
 
 ## The hemlock
 
-Athens was the richest Greek city and the most dangerous for a philosopher. In 404, after defeat by Sparta, an oligarchy known as the [Thirty Tyrants](https://en.wikipedia.org/wiki/Thirty_Tyrants) briefly ruled by terror.[^14] One of its leaders, [Critias](https://en.wikipedia.org/wiki/Critias), had been an associate of Socrates.[^15] In 399 a jury of citizens convicted Socrates of impiety and corrupting the young.[^16] He was sentenced to drink hemlock.[^17] The charges were religious. The resentment may have been political.[^18]
+Athens was the richest Greek city and the most dangerous for a philosopher. In 404, after defeat by Sparta, an oligarchy known as the [Thirty Tyrants](https://grokipedia.com/page/Thirty_Tyrants) briefly ruled by terror.[^14] One of its leaders, [Critias](https://grokipedia.com/page/Critias), had been an associate of Socrates.[^15] In 399 a jury of citizens convicted Socrates of impiety and corrupting the young.[^16] He was sentenced to drink hemlock.[^17] The charges were religious. The resentment may have been political.[^18]
 
 ## The grove
 
-His student [Plato](https://en.wikipedia.org/wiki/Plato) drew a lesson. In about 387 he founded the [Academy](https://en.wikipedia.org/wiki/Platonic_Academy) in a sacred olive grove outside the city walls.[^19] Aristotle studied there for twenty years.[^20] A school with property and a line of heads could outlast any one teacher's enemies.
+His student [Plato](https://plato.stanford.edu/entries/plato/) drew a lesson. In about 387 he founded the [Academy](https://iep.utm.edu/plato-academy/) in a sacred olive grove outside the city walls.[^19] Aristotle studied there for twenty years.[^20] A school with property and a line of heads could outlast any one teacher's enemies.
 
 ## The tutor
 
-Power soon came looking for philosophers. In 343 [Philip II of Macedon](https://en.wikipedia.org/wiki/Philip_II_of_Macedon) invited Aristotle to tutor his thirteen-year-old son, Alexander, at Mieza near the royal capital.[^21] Aristotle's father had been physician to Philip's father, and the family ties may explain the choice.[^22] Philosophy was now attached to the court that would conquer Greece.
+Power soon came looking for philosophers. In 343 [Philip II of Macedon](https://grokipedia.com/page/Philip_II_of_Macedon) invited Aristotle to tutor his thirteen-year-old son, Alexander, at Mieza near the royal capital.[^21] Aristotle's father had been physician to Philip's father, and the family ties may explain the choice.[^22] Philosophy was now attached to the court that would conquer Greece.
 
 ## The Lyceum
 
-In 335, with Athens under Macedonian rule,[^23] Aristotle returned and set up a school at the [Lyceum](https://en.wikipedia.org/wiki/Lyceum_(classical)), with a library.[^24] He organized research by subject, from biology to politics.[^25] When Alexander died and Athens turned on him, he passed the school to [Theophrastus](https://en.wikipedia.org/wiki/Theophrastus) and fled.[^26]
+In 335, with Athens under Macedonian rule,[^23] Aristotle returned and set up a school at the [Lyceum](https://grokipedia.com/page/Lyceum_%28classical%29), with a library.[^24] He organized research by subject, from biology to politics.[^25] When Alexander died and Athens turned on him, he passed the school to [Theophrastus](https://plato.stanford.edu/entries/theophrastus/) and fled.[^26]
 
 ## The porch
 
-In the uncertain world of Alexander's successors, a shipwrecked merchant, [Zeno of Citium](https://en.wikipedia.org/wiki/Zeno_of_Citium), came to Athens, studied with the Cynic [Crates](https://en.wikipedia.org/wiki/Crates_of_Thebes), and from about 300 taught in the Painted Stoa.[^27] Stoicism taught how to live well whatever kings did.
+In the uncertain world of Alexander's successors, a shipwrecked merchant, [Zeno of Citium](https://grokipedia.com/page/Zeno_of_Citium), came to Athens, studied with the Cynic [Crates](https://grokipedia.com/page/Crates_of_Thebes), and from about 300 taught in the Painted Stoa.[^27] Stoicism taught how to live well whatever kings did.
 
 ## The Museum
 
-Kings offered philosophers something better than a porch. In Alexandria, [Demetrius of Phalerum](https://en.wikipedia.org/wiki/Demetrius_of_Phalerum),[^28] an exiled Athenian statesman and a student in Aristotle's line, may have proposed a great library to [Ptolemy I](https://en.wikipedia.org/wiki/Ptolemy_I_Soter), who died about 283.[^29] It was probably built under his son. Scholars at the attached [Museum](https://en.wikipedia.org/wiki/Musaeum) were salaried by the state, paid no taxes, and received free room and board.[^30] Eratosthenes measured the earth there.[^31]
+Kings offered philosophers something better than a porch. In Alexandria, [Demetrius of Phalerum](https://grokipedia.com/page/Demetrius_of_Phalerum),[^28] an exiled Athenian statesman and a student in Aristotle's line, may have proposed a great library to [Ptolemy I](https://grokipedia.com/page/Ptolemy_I_Soter), who died about 283.[^29] It was probably built under his son. Scholars at the attached [Museum](https://grokipedia.com/page/Mouseion) were salaried by the state, paid no taxes, and received free room and board.[^30] Eratosthenes measured the earth there.[^31]
 
 ## Weighing the evidence
 
@@ -48,52 +48,75 @@ Almost everything here comes through later writers. Herodotus told the eclipse s
 
 ## The long view
 
-How did philosophy come to depend on kings? Each free city offered room to think, and each, under strain, punished thinkers who seemed to threaten it. The Pythagoreans were burned out in Croton; Socrates was executed in Athens, and Aristotle fled it. Schools with property gave some protection. Royal money gave more. Alexander's tutor founded a research school, and an Athenian exile helped build the Ptolemies' library. Patrons protect what serves them: in 145 BC [Ptolemy VIII](https://en.wikipedia.org/wiki/Ptolemy_VIII_Physcon) purged Alexandria's intellectuals, and its scholars scattered.[^36]
+How did philosophy come to depend on kings? Each free city offered room to think, and each, under strain, punished thinkers who seemed to threaten it. The Pythagoreans were burned out in Croton; Socrates was executed in Athens, and Aristotle fled it. Schools with property gave some protection. Royal money gave more. Alexander's tutor founded a research school, and an Athenian exile helped build the Ptolemies' library. Patrons protect what serves them: in 145 BC [Ptolemy VIII](https://grokipedia.com/page/Ptolemy_VIII_Physcon) purged Alexandria's intellectuals, and its scholars scattered.[^36]
 
 **[Take the tour →](https://arxcortex.io/chronosphere#play/tour/greek-philosophy)**
 
-
 ## Notes
 
-[^1]: "Aristotle," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Aristotle. The article says anti-Macedonian hostility "prompted Aristotle to withdraw to Chalcis on the island of Euboea ... to evade a potential trial for impiety akin to that faced by Socrates."
-[^2]: "Aristotle," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Aristotle. The article reports that he was said to have stated "I will not allow the Athenians to sin twice against philosophy."
-[^3]: "Aristotle," Grokipedia. "He died there the following year, in 322 BC."
-[^4]: "Trial of Socrates," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Trial_of_Socrates.
-[^5]: "Eclipse of Thales," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Eclipse_of_Thales. "According to the ancient Greek historian Herodotus (writing about 150 years later)."
-[^6]: "Eclipse of Thales," Wikipedia. The only eclipse matching the place and era is "the eclipse of 28 May 585 BC."
-[^7]: "Eclipse of Thales," Wikipedia. "How exactly Thales could have predicted a solar eclipse remains uncertain, however, and modern scholars are sceptical of the story's veracity."
-[^8]: "Thales of Miletus," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Thales_of_Miletus. The article describes water "as the originating substance and principle (archē) of the cosmos."
-[^9]: "Pythagoras," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Pythagoras. "most agree that he travelled to Croton in southern Italy around 530 BC, where he founded a school in which initiates were allegedly sworn to secrecy."
-[^10]: "Pythagoras," Wikipedia. "Following Croton's decisive victory over Sybaris in around 510 BC, Pythagoras's followers came into conflict with supporters of democracy, and their meeting houses were burned."
-[^11]: "Parmenides," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Parmenides. "Parmenides was born in the Greek colony of Elea to a wealthy and illustrious family."
-[^12]: "Parmenides," Wikipedia. The article says he held that "all reality is one, change is impossible," and that he "rejected the evidence of the senses, believing that truth could only be found through reason."
-[^13]: "Parmenides," Wikipedia. "in the dialogue Parmenides Plato portrays him as visiting Athens at the age of 65, when Socrates was a young man."
-[^14]: "Thirty Tyrants," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Thirty_Tyrants. The Thirty ruled Athens from 404 to 403 BC.
-[^15]: "Thirty Tyrants," Wikipedia. "Led by Critias"; Critias "a former pupil of Socrates."
-[^16]: "Trial of Socrates," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Trial_of_Socrates. The trial of 399 BC concerned the charges of impiety (asebeia) and corrupting the young; the jurors were "male-citizen jurors chosen by lot."
-[^17]: "Trial of Socrates," Wikipedia. The jury "agreed to a sentence of death to be executed by Socrates's drinking a poisonous beverage of hemlock."
-[^18]: "Trial of Socrates," Wikipedia. "Another possible source of resentment were the political views that he and his associates were thought to have embraced," among them Critias.
-[^19]: "Platonic Academy," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Platonic_Academy. Plato founded the Academy "in ca. 387 BC"; the site held "a sacred grove of olive trees dedicated to Athena ... outside the city walls."
-[^20]: "Platonic Academy," Wikipedia. "Aristotle studied there for twenty years (367 BC – 347 BC)."
-[^21]: "Aristotle," Wikipedia. "In 343/42 BC, Aristotle was invited to Pella by Philip II of Macedon to become the tutor to his thirteen-year-old son Alexander ... Aristotle taught Alexander at the private school of Mieza."
-[^22]: "Aristotle," Wikipedia. Aristotle was the son of Nicomachus, "the personal physician of King Amyntas of Macedon"; the choice of tutor was "perhaps influenced by the relationship of Aristotle's family with the Macedonian dynasty."
-[^23]: "Lyceum (classical)," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Lyceum_%28classical%29. It records that in 335 BC Athens fell under Macedonian rule and Aristotle, aged 50, returned from Asia.
-[^24]: "Aristotle," Wikipedia. "He established a library in the Lyceum."
-[^25]: "Lyceum (classical)," Wikipedia. "Aristotle's main focus as a teacher was cooperative research"; students "were assigned historical or scientific research."
-[^26]: "Aristotle," Wikipedia. "Aristotle left his works to Theophrastus, his successor as the head of the Lyceum."
-[^27]: "Zeno of Citium," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Zeno_of_Citium. Zeno "survived a shipwreck," studied with Crates of Thebes, and was founder of the Stoic school, "which he taught in Athens from about 300 BC"; his followers took their name from the Stoa Poikile.
-[^28]: "Library of Alexandria," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Library_of_Alexandria. The *Letter of Aristeas* calls Demetrius "a student of Aristotle"; Diogenes Laertius makes him a student of Theophrastus.
-[^29]: "Library of Alexandria," Wikipedia. "The idea of the library in Alexandria may have been proposed by Demetrius of Phalerum, an exiled Athenian statesman living in Alexandria, to Ptolemy I Soter," whose reign ran to about 283 BC; "the library itself was probably not built until the reign of his son Ptolemy II Philadelphus."
-[^30]: "Musaeum," Wikipedia, accessed December 21, 2026, https://en.wikipedia.org/wiki/Musaeum. "scholars and staff members were salaried by the State and paid no taxes. According to Strabo, they also received free room and board."
-[^31]: "Library of Alexandria," Wikipedia. Eratosthenes of Cyrene "calculated the circumference of the earth within a few hundred kilometers of accuracy."
-[^32]: "Eclipse of Thales," Wikipedia.
-[^33]: "Parmenides," Wikipedia. Plato "composes a situation" in which Parmenides and Zeno meet the young Socrates; the dialogue is a literary setting.
-[^34]: "Trial of Socrates," Wikipedia. The political reading rests on his association with Critias and Alcibiades.
-[^35]: "Library of Alexandria," Wikipedia. Sources disagree on whether Ptolemy I or Ptolemy II founded the library.
-[^36]: "Library of Alexandria," Wikipedia. The decline "began with the purging of intellectuals from Alexandria in 145 BC during the reign of Ptolemy VIII Physcon," after which scholars "fled to other cities."
+[^1]: Christopher Shields, "Aristotle," *Stanford Encyclopedia of Philosophy*, substantive revision August 25, 2020, https://plato.stanford.edu/entries/aristotle/; "Aristotle," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Aristotle. Shields notes that Aristotle retired from Athens in 323 BC amid "a resurgence of the always-simmering anti-Macedonian sentiment in Athens," while Grokipedia adds that he withdrew "to evade a potential trial for impiety akin to that faced by Socrates."
+[^2]: Shields, "Aristotle." Shields reports the tradition "that he saw no reason to permit Athens to sin twice against philosophy."
+[^3]: Shields, "Aristotle." "He withdrew directly to Chalcis, on Euboea, an island off the Attic coast, and died there of natural causes the following year, in 322."
+[^4]: Debra Nails and S. Sara Monoson, "Socrates," *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/socrates/.
+[^5]: Herodotus, *The Histories*, trans. A. D. Godley (Cambridge, MA: Harvard University Press, 1920), 1.74, Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+1.74. Herodotus writes that "during the battle the day was suddenly turned to night. Thales of Miletus had foretold this loss of daylight to the Ionians, fixing it within the year in which the change did indeed happen."
+[^6]: "Eclipse of Thales," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Eclipse_of_Thales; Patricia O'Grady, "Thales of Miletus," *Internet Encyclopedia of Philosophy*, https://iep.utm.edu/thales/. Grokipedia dates the event to May 28, 585 BC.
+[^7]: "Eclipse of Thales," Grokipedia. The article notes that historians such as Otto Neugebauer expressed doubt about whether Thales could have predicted the eclipse.
+[^8]: Aristotle, *Metaphysics*, trans. Hugh Tredennick (Cambridge, MA: Harvard University Press, 1933), 1.983b, Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0052:book=1:section=983b. Aristotle writes: "Thales, the founder of this school of philosophy, says the permanent entity is water."
+[^9]: Carl Huffman, "Pythagoras," *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/pythagoras/. Huffman notes that Pythagoras "emigrated to the Greek city of Croton in southern Italy ca. 530 BCE," and reports Aristoxenus's testimony that the Pythagoreans held that "not all things were to be spoken to all people."
+[^10]: "Pythagoras," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Pythagoras. Following Croton's victory around 510 BC, democratic uprisings "burned Pythagorean meeting houses and expelled adherents."
+[^11]: "Parmenides," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Parmenides; John Palmer, "Parmenides," *Stanford Encyclopedia of Philosophy*, substantive revision March 4, 2025, https://plato.stanford.edu/entries/parmenides/. Grokipedia notes that he came from an affluent, possibly aristocratic family in Elea.
+[^12]: Palmer, "Parmenides." Palmer analyzes Parmenides's metaphysical poem distinguishing the way of truth from mortal opinion.
+[^13]: Palmer, "Parmenides." "Plato describes Parmenides as about sixty-five years old and Socrates, with whom he converses in the first part of the dialogue, as 'quite young then.'"
+[^14]: "Thirty Tyrants," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Thirty_Tyrants. The Spartan-installed oligarchy ruled Athens from September 404 BC to autumn 403 BC.
+[^15]: "Critias," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Critias; Nails and Monoson, "Socrates."
+[^16]: Plato, *Apology*, trans. Benjamin Jowett, Internet History Sourcebooks Project, Fordham University, https://sourcebooks.fordham.edu/ancient/plato-apology.asp; "Trial of Socrates," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Trial_of_Socrates. Grokipedia notes that for this capital case the citizen jury panel totaled 501 individuals.
+[^17]: "Trial of Socrates," Grokipedia; Nails and Monoson, "Socrates."
+[^18]: "Trial of Socrates," Grokipedia. The article reviews the political subtext behind the formal religious charges, including fears of recurring tyranny tied to Critias.
+[^19]: Lewis Trelawny-Cassity, "Plato: The Academy," *Internet Encyclopedia of Philosophy*, https://iep.utm.edu/plato-academy/; "Platonic Academy," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Platonic_Academy. Trelawny-Cassity describes the site as "an area outside of the Athens city walls that originally held a sacred grove," while Grokipedia dates the founding to around 387 BC.
+[^20]: Shields, "Aristotle"; "Aristotle," Grokipedia. Grokipedia states that Aristotle remained at the Academy "continuously for approximately twenty years, until Plato's death in 347 BC."
+[^21]: Shields, "Aristotle." "In 343, upon the request of Philip, the king of Macedon, Aristotle left Lesbos for Pella, the Macedonian capital, in order to tutor the king's thirteen-year-old son, Alexander." On Mieza, see "Aristotle," Grokipedia.
+[^22]: "Aristotle," Grokipedia; Shields, "Aristotle." Aristotle's father Nicomachus had served as court physician to King Amyntas of Macedon.
+[^23]: "Lyceum (classical)," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Lyceum_%28classical%29; Shields, "Aristotle."
+[^24]: Shields, "Aristotle." "In all these areas, the Lyceum collected manuscripts, thereby, according to some ancient accounts, assembling the first great library of antiquity."
+[^25]: Shields, "Aristotle." "Members of the Lyceum conducted research into a wide range of subjects, all of which were of interest to Aristotle himself: botany, biology, logic, music, mathematics, astronomy, medicine, cosmology ... history, government and political theory, and the arts."
+[^26]: Katerina Ierodiakonou, "Theophrastus," *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/theophrastus/; "Aristotle," Grokipedia. Grokipedia notes that Theophrastus, "his longtime colleague and successor by designation," assumed leadership of the Lyceum.
+[^27]: Diogenes Laertius, *Lives of Eminent Philosophers*, trans. R. D. Hicks (Cambridge, MA: Harvard University Press, 1925), 7.2, Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=7:chapter=1; Marion Durand, Simon Shogry, and Dirk Baltzly, "Stoicism," *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/stoicism/. Diogenes reports that Zeno "was shipwrecked on a voyage from Phoenicia to Peiraeus with a cargo of purple"; Durand, Shogry, and Baltzly write that "The Stoic school was founded around 300 BCE by Zeno of Citium ... who also studied under the Cynic Crates" and taught at the Painted Porch (*stoa poikilê*).
+[^28]: Diogenes Laertius, *Lives of Eminent Philosophers*, 5.75, Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=5:chapter=5; "Demetrius of Phalerum," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Demetrius_of_Phalerum. Diogenes records Demetrius as a pupil of Theophrastus in Aristotle's Peripatetic line.
+[^29]: "Library of Alexandria," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Library_of_Alexandria; "Ptolemy I Soter," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Ptolemy_I_Soter. The founding is attributed variously to Ptolemy I and his son Ptolemy II Philadelphus.
+[^30]: Strabo, *Geography*, trans. H. C. Hamilton and W. Falconer (London: George Bell and Sons, 1903), 17.1.8, Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=17:chapter=1:section=8; "Mouseion," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Mouseion. Strabo describes the Museum as having "a large hall, in which the men of learning, who belong to the Museum, take their common meal," holding property in common; Grokipedia adds that resident scholars received stipends, housing, communal meals, and tax exemptions.
+[^31]: "Library of Alexandria," Grokipedia; "Eratosthenes," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Eratosthenes.
+[^32]: Herodotus, *Histories*, 1.74; "Eclipse of Thales," Grokipedia.
+[^33]: Palmer, "Parmenides." Palmer calls the dialogue's setting "a fictionalized visit to Athens."
+[^34]: "Trial of Socrates," Grokipedia; Nails and Monoson, "Socrates."
+[^35]: "Library of Alexandria," Grokipedia.
+[^36]: "Library of Alexandria," Grokipedia; "Ptolemy VIII Physcon," Grokipedia, accessed December 21, 2026, https://grokipedia.com/page/Ptolemy_VIII_Physcon. Grokipedia notes the purge of Alexandrian intellectuals in 145 BC.
 
 ## Bibliography
 
-Grokipedia. "Aristotle"; "Thales of Miletus"; "Trial of Socrates." Accessed December 21, 2026. https://grokipedia.com/.
+Aristotle. *Metaphysics*. Translated by Hugh Tredennick. Cambridge, MA: Harvard University Press, 1933. Perseus Digital Library. https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0052:book=1:section=983b.
 
-Wikipedia. "Aristotle"; "Eclipse of Thales"; "Library of Alexandria"; "Lyceum (classical)"; "Musaeum"; "Parmenides"; "Platonic Academy"; "Pythagoras"; "Thirty Tyrants"; "Trial of Socrates"; "Zeno of Citium." Accessed December 21, 2026. https://en.wikipedia.org/.
+Diogenes Laertius. *Lives of Eminent Philosophers*. Translated by R. D. Hicks. Cambridge, MA: Harvard University Press, 1925. Perseus Digital Library. https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=7:chapter=1.
+
+Durand, Marion, Simon Shogry, and Dirk Baltzly. "Stoicism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/stoicism/.
+
+Grokipedia. "Aristotle"; "Critias"; "Demetrius of Phalerum"; "Eclipse of Thales"; "Eratosthenes"; "Library of Alexandria"; "Lyceum (classical)"; "Mouseion"; "Parmenides"; "Platonic Academy"; "Ptolemy I Soter"; "Ptolemy VIII Physcon"; "Pythagoras"; "Thirty Tyrants"; "Trial of Socrates." Accessed December 21, 2026. https://grokipedia.com/.
+
+Herodotus. *The Histories*. Translated by A. D. Godley. Cambridge, MA: Harvard University Press, 1920. Perseus Digital Library. https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+1.74.
+
+Huffman, Carl. "Pythagoras." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/pythagoras/.
+
+Ierodiakonou, Katerina. "Theophrastus." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/theophrastus/.
+
+Nails, Debra, and S. Sara Monoson. "Socrates." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/socrates/.
+
+O'Grady, Patricia. "Thales of Miletus." *Internet Encyclopedia of Philosophy*. https://iep.utm.edu/thales/.
+
+Palmer, John. "Parmenides." *Stanford Encyclopedia of Philosophy*. Substantive revision March 4, 2025. https://plato.stanford.edu/entries/parmenides/.
+
+Plato. *Apology*. Translated by Benjamin Jowett. Internet History Sourcebooks Project, Fordham University. https://sourcebooks.fordham.edu/ancient/plato-apology.asp.
+
+Shields, Christopher. "Aristotle." *Stanford Encyclopedia of Philosophy*. Substantive revision August 25, 2020. https://plato.stanford.edu/entries/aristotle/.
+
+Strabo. *Geography*. Translated by H. C. Hamilton and W. Falconer. London: George Bell and Sons, 1903. Perseus Digital Library. https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=17:chapter=1:section=8.
+
+Trelawny-Cassity, Lewis. "Plato: The Academy." *Internet Encyclopedia of Philosophy*. https://iep.utm.edu/plato-academy/.

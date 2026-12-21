@@ -57,6 +57,32 @@ if raw is not None:
         errors.append(f'papers.json: invalid JSON: {e}')
 scan('papers.json', raw or '')
 
+
+# Wikipedia citations are banned. en.wikisource.org (public-domain primary-source
+# transcripts) is allowed, so only the wikipedia.org host is matched.
+WIKIPEDIA = re.compile(r'(?i)(?:[a-z0-9-]+\.)*wikipedia\.org')
+# Older long-form papers whose Wikipedia scrub is still pending: warn, do not fail.
+WIKI_WARN_ONLY = {
+    'chronosphere-geo-1757-company-era',
+    'chronosphere-geo-2018-the-2010s',
+    'chronosphere-religion-1700-confessional-world',
+    'elite-theory-and-regime-cycles',
+    'russian-religious-and-cosmic-philosophy',
+}
+wiki_hits = {}  # slug -> number of wikipedia.org occurrences
+
+def check_wikipedia(slug, path, text):
+    hits = list(WIKIPEDIA.finditer(text))
+    if not hits:
+        return
+    wiki_hits[slug] = len(hits)
+    lines = sorted({text.count('\n', 0, m.start()) + 1 for m in hits})
+    msg = f'{path}: {len(hits)} wikipedia.org link(s)/citation(s) on line(s) {lines}'
+    if slug in WIKI_WARN_ONLY:
+        warnings.append(msg + ' (older long-form paper; Wikipedia scrub pending)')
+    else:
+        errors.append(msg + ' (Wikipedia citations are not allowed)')
+
 listed = set()
 if manifest is not None:
     tracks = {t['id'] for t in manifest.get('tracks', [])}
@@ -88,6 +114,7 @@ if manifest is not None:
         if md is None:
             continue
         scan(f, md)
+        check_wikipedia(e.get('slug', s), f, md)
         if not md.lstrip().startswith('# '):
             errors.append(f'{f}: must start with a level-1 title')
         defs = set(re.findall(r'^\[\^(\w+)\]:', md, re.M))
@@ -126,5 +153,10 @@ for e in errors:
     print('ERROR', e)
 n = len(manifest.get('papers', [])) if manifest else 0
 priv = sum(1 for e in errors if 'privacy/' in e)
+wiki_new = sum(v for k, v in wiki_hits.items() if k not in WIKI_WARN_ONLY)
+wiki_old = sorted(k for k in wiki_hits if k in WIKI_WARN_ONLY)
 print(f'Checked {n} papers. Errors: {len(errors)}. Privacy hits: {priv}. Warnings: {len(warnings)}.')
+print(f'Wikipedia hits: {wiki_new} in papers where Wikipedia is banned; '
+      f'{len(wiki_old)} older long-form paper(s) still cite wikipedia.org'
+      + (f' ({', '.join(wiki_old)})' if wiki_old else '') + '.')
 sys.exit(1 if errors else 0)
